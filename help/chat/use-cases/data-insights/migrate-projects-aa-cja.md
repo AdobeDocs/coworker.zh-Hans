@@ -48,7 +48,7 @@ ht-degree: 1%
 
 ## 从AA到CJA的分步计划开始
 
->[!VIDEO](https://video.tv.adobe.com/v/3508619/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508685/?captions=chi_hans&learn=on&enablevpops)
 
 >[!IMPORTANT]
 >

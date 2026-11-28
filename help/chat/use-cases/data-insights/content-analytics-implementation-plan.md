@@ -45,7 +45,7 @@ ht-degree: 0%
 - 现有CJA部署与独立Content Analytics实施之间的计划有何不同。
 - 如何跟踪进度、修订假设并将实施任务导出到CSV和Jira。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508620/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508676/?captions=chi_hans&learn=on&enablevpops)
 
 ## 将Content Analytics添加到现有CJA部署
 
