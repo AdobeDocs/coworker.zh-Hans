@@ -4,9 +4,9 @@ title: 同事聊天工作流
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 0089deb08fffb7ff7318d3b8ad0d89d465999793
+source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
 workflow-type: tm+mt
-source-wordcount: '9483'
+source-wordcount: '9536'
 ht-degree: 6%
 ---
 # 同事聊天工作流 {#use-cases}
@@ -176,7 +176,7 @@ Co-worker Chat允许您使用自然语言查询、分析和处理[!DNL Experienc
 | [创建内容简介](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | 将批准的营销活动方向转换为对选件、音调、关键消息、渠道、区域设置、变体和所需内容的需求。 | `content-brief` | Adobe Journey Optimizer (AJO) | “将这份简报转变为向已失效的美国订阅者发送温暖回信的要求：到星期日将有20%的折扣，以CTR作为KPI。” |
 | [生成图像](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | 创建或转换已批准投放位置的Campaign可视化图表，包括主页图像、裁剪、叠加、变体和签名资产。 | `generate-image` | Adobe Journey Optimizer (AJO) | “使用批准的品牌方向生成此春季销售电子邮件的优质主页图像。” |
 | [保存渠道内容](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | 将批准的营销活动内容另存为草稿资源，或将其填写到AJO或其他支持的操作解决方案中的源模板。 | `save-channel-content` | Adobe Journey Optimizer (AJO) | “将批准的内容填写到源模板中，并准备对其进行审查。” |
-| [修改并重新生成内容](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | 将确认的更改应用于现有促销活动内容，包括措辞、语气、翻译、主题行、行动要求和审核结果。 | `revise-regenerate-content` | Adobe Journey Optimizer (AJO) | “在保留已批准的报价和CTA的同时，让气氛更加温暖。” |
+| [修改并重新生成内容](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | 将确认的更改应用于现有营销活动内容，包括措辞、语调、翻译、主题行、CTA 以及审阅结果。 | `revise-regenerate-content` | Adobe Journey Optimizer (AJO) | “在保留已批准的报价和CTA的同时，让气氛更加温暖。” |
 
 **相关信息**
 
@@ -308,6 +308,8 @@ Co-worker Chat允许您使用自然语言查询、分析和处理[!DNL Experienc
 **相关信息**
 
 * [Adobe Campaign入门](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/new/get-started){target="_blank"}提供了Adobe Campaign v8的概述。
+* [使用AI](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/ai-features){target="_blank"}概述Adobe Campaign v8中的同事和可用技能。
+* [在Campaign Web中使用人工智能](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"}说明如何从Campaign Web打开同事，并列出建议的提示。
 
 ## 优化
 

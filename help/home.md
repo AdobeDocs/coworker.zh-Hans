@@ -4,10 +4,10 @@ description: 了解Adobe CX Enterprise Coworker，它是一个AI支持的团队�
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 69468cabd86925ee6a7f3f86022ffefb26ffa66c
+source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
 workflow-type: tm+mt
-source-wordcount: '1369'
-ht-degree: 14%
+source-wordcount: '1372'
+ht-degree: 16%
 ---
 # CX Enterprise Coworker概述 {#overview}
 
@@ -48,6 +48,7 @@ Co-worker专为运行复杂、跨职能客户体验工作流的组织而构建�
 
 * Real-Time CDP
 * Adobe Journey Optimizer
+* Adobe Campaign v8
 * Customer Journey Analytics
 * Adobe Analytics
 * Adobe Target
