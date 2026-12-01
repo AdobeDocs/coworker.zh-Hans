@@ -5,9 +5,9 @@ jira: KT-22106
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1fd895142c5f222c3a5f47e30390d2cf9072fad1
+source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
 workflow-type: tm+mt
-source-wordcount: '2131'
+source-wordcount: '2140'
 ht-degree: 3%
 ---
 # 同事聊天入门 {#ui-guide}
@@ -25,6 +25,7 @@ ht-degree: 3%
 | Real-Time CDP | 现在可用 | 即将推出 |
 | Adobe Journey Optimizer | 现在可用 | 即将推出 |
 | Adobe Journey Optimizer B2B Edition | 现在可用 | 即将推出 |
+| Adobe Campaign v8 | 现在可用 | 现在可用 |
 | Customer Journey Analytics | 现在可用 | 现在可用 |
 | Customer Journey Analytics B2B edition | 现在可用 | 现在可用 |
 | Content Analytics | 现在可用 | 现在可用 |
@@ -40,7 +41,7 @@ ht-degree: 3%
 
 使用您的Adobe凭据登录到[!DNL Coworker]。
 
-1. 使用您的Adobe ID [登录](https://experienceleague.adobe.com/zh-hans/docs/core-services/interface/experience-cloud#sign-in-to-cx-enterprise)到CX Enterprise。
+1. 使用您的Adobe ID [登录](https://experienceleague.adobe.com/en/docs/core-services/interface/experience-cloud#sign-in-to-cx-enterprise)到CX Enterprise。
 
    登录后，您可以从[!DNL CX Enterprise]应用程序菜单或使用直接链接打开[!DNL Coworker]：
 
@@ -52,7 +53,7 @@ ht-degree: 3%
 
 ## 了解同事聊天的基础知识
 
->[!VIDEO](https://video.tv.adobe.com/v/3498575?captions=chi_hans&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3498558?learn=on)
 
 ## 指定您的同事首选项 {#preferences}
 
@@ -63,7 +64,7 @@ ht-degree: 3%
 | 设置/选项 | 使用它可以 |
 | --- | --- |
 | 帐户名称和电子邮件 | 确认用于登录的Adobe帐户。 |
-| **[!UICONTROL 通知]** （铃铛图标） | 查看您的[通知](https://experienceleague.adobe.com/zh-hans/docs/core-services/interface/features/account-preferences#subscribe-to-notifications-in-experience-cloud)。 |
+| **[!UICONTROL 通知]** （铃铛图标） | 查看您的[通知](https://experienceleague.adobe.com/en/docs/core-services/interface/features/account-preferences#subscribe-to-notifications-in-experience-cloud)。 |
 | **[!UICONTROL 主题]** | 在浅色和深色主题之间切换。 |
 | **[!UICONTROL 应用设置]** | 查看帐户详细信息和工作区设置。 |
 | **[!UICONTROL 首选项]** | 打开您的帐户[首选项](https://experienceleague.adobe.com/zh-hans/docs/core-services/interface/features/account-preferences)。 箭头指示页面在Co-worker外部打开。 |
@@ -106,7 +107,7 @@ ht-degree: 3%
 1. [打开同事](#sign-in)。
 1. 执行以下操作之一：
 
-   * 在&#x200B;**[!UICONTROL “为您建议”]**&#x200B;下选择一个提示。 Co-worker Chat将其添加到输入框中，您可以在其中编辑它。
+   * 在&#x200B;**[!UICONTROL 下给您]**&#x200B;建议的Select提示。 Co-worker Chat将其添加到输入框中，您可以在其中编辑它。
    * 在&#x200B;**[!UICONTROL 向同事询问任何内容]**&#x200B;框中输入您自己的请求。
 
 1. （可选）添加上下文，选择同事聊天如何响应或听写您的消息。 请参阅[添加上下文并选择响应样式](#input-options)。
@@ -218,15 +219,15 @@ Chat同事会实时显示其工作，然后返回答案。 响应可能包括其
 技能是“同事聊天”在应用时自动使用的专用功能。 您也可以在聊天中键入&#x200B;**/**&#x200B;以自己开始一项技能。 “**[!UICONTROL 技能]**”选项卡列出了所有已安装的技能。
 
 1. 在&#x200B;**[!UICONTROL 技能]**&#x200B;选项卡上，单击&#x200B;**[!UICONTROL 添加技能]**&#x200B;以从新来源安装技能。
-1. 在&#x200B;**[!UICONTROL 搜索]**&#x200B;中输入名称以查找技能。
+1. 在&#x200B;**[!UICONTROL 搜索]**中输入名称以查找技能。
 使用视图切换可在网格和列表布局之间切换。
-1. 选择一种技能，以查看Co-worker Chat使用插件时该插件所属的插件及其包含的文件。
+1. Select是一种技能，用于查看Co-worker Chat使用插件时它所属的插件及其包含的文件。
 
 1. （可选）单击&#x200B;**[!UICONTROL 查看SKILL.md]**&#x200B;阅读完整的技能定义，或单击&#x200B;**[!UICONTROL 删除Source]**&#x200B;卸载技能。
 
 ### 连接服务器 {#server}
 
-Server A集成将同事聊天连接到外部工具和服务，例如Adobe Journey Optimizer、Real-Time CDP、Target和Workfront。
+Server A集成将同事聊天连接到外部工具和服务，例如Adobe Journey Optimizer、Adobe Campaign v8、Real-Time CDP、Target和Workfront。
 
 1. 导航到&#x200B;**[!UICONTROL 自定义项]** > **[!UICONTROL 用户]** > **[!UICONTROL 集成]**
 
@@ -242,9 +243,9 @@ Server A集成将同事聊天连接到外部工具和服务，例如Adobe Journe
 
    * **[!UICONTROL 服务器名称]**（必需）：输入可在集成列表中标识该服务器的名称，例如`github`或`slack`。
    * **[!UICONTROL Source URL或命令]**（必需）：输入同事聊天连接的地址，例如`https://mcp.example.com/sse`。
-   * **[!UICONTROL 连接类型]**：选择服务器用于与同事聊天进行通信的协议： **[!UICONTROL SSE]**（服务器发送的事件）或&#x200B;**[!UICONTROL HTTP]**。 默认值为&#x200B;**[!UICONTROL SSE]**。
+   * **[!UICONTROL 连接类型]**： Select服务器用于与同事聊天通信的协议： **[!UICONTROL SSE]** （服务器发送的事件）或&#x200B;**[!UICONTROL HTTP]**。 默认值为&#x200B;**[!UICONTROL SSE]**。
    * **[!UICONTROL 工具超时（秒）]**：设置同事聊天在此服务器上等待工具响应的时间，然后停止请求。 默认值为60秒。
-   * **[!UICONTROL 身份验证]**：选择Co-worker Chat向服务器证明其身份的方式。 默认值为&#x200B;**[!UICONTROL 无]**，它不发送任何凭据。 如果服务器需要凭据，请选择其他方法。
+   * **[!UICONTROL 身份验证]**： Select Co-worker Chat如何向服务器证明其身份。 默认值为&#x200B;**[!UICONTROL 无]**，它不发送任何凭据。 如果服务器需要凭据，则使用Select作为另一种方法。
    * **[!UICONTROL 标头]**：单击&#x200B;**[!UICONTROL 添加标头]**&#x200B;将每个请求都发送到服务器时额外的HTTP标头（如API密钥）。 此选项是可选的。
 
 1. 单击&#x200B;**[!UICONTROL 添加]**。
