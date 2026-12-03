@@ -6,9 +6,9 @@ description: 了解CX Enterprise中的人工智能工具。 在CX Enterprise中�
 solution: Coworker
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
-source-git-commit: 4c82db341547bf3009009a3fea4a88e294ce6c24
+source-git-commit: 93419d7124f807d8862daab11856b1d3e95afe85
 workflow-type: tm+mt
-source-wordcount: '408'
+source-wordcount: '411'
 ht-degree: 20%
 ---
 
@@ -19,6 +19,7 @@ ht-degree: 20%
 - 管理 {#administration}
   - [同事的访问控制](./administration/access-control.md)
   - [审核同事事件](./administration/audit.md)
+  - {hide-from-toc}[管理同事积分](./administration/manage-credits.md)
 - 同事聊天 {#chat}
   - [关于同事聊天](./chat/overview.md)
   - [开始使用同事聊天](./chat/ui-guide.md)
