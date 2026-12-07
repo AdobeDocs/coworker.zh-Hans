@@ -23,4 +23,4 @@ ht-degree: 0%
 
 了解如何使用CX Enterprise Coworker通过免费对话在Adobe Campaign v8中将营销活动简报转换为放弃的购物车受众。 在本视频中，优化定位规则，使用配置文件示例和条件细分验证结果，然后批准受众创建并查看Campaign中生成的工作流。
 
->[!VIDEO](https://video.tv.adobe.com/v/3509274/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509282/?captions=chi_hans&learn=on)
