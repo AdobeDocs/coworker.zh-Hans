@@ -5,9 +5,9 @@ role: User, Developer
 level: Beginner, Intermediate
 last-substantial-update: 2026-09-22
 jira: KT-22451
-source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
+source-git-commit: 4569461e6d184b263b5a08f7b0837c59cd7962d5
 workflow-type: tm+mt
-source-wordcount: '677'
+source-wordcount: '586'
 ht-degree: 0%
 ---
 
@@ -40,18 +40,6 @@ ht-degree: 0%
 1. 当同事保存、更新或删除内存时，在聊天中查看确认卡或通知。
 
 同事在保存请求的首选项之前会评估该首选项是否有效。
-
-## 不支持的内存内容 {#unsupported-memory-content}
-
-显式请求不会扩展内存支持的内容。 以下内容超出了此版本的内存范围：
-
-| 内容 | 示例 |
-| --- | --- |
-| 业务规则或逻辑 | 根据业务定义，客户流失是指处于不活动状态90天。 |
-| 词汇表或术语映射 | 从在线订单到特定分析量度的映射。 |
-| 可重复使用的工作流或过程 | 准备和发布促销活动报告的常规程序。 |
-
-将工作默认值与业务含义分开。 默认数据视图标识您通常工作的位置。 它不会定义量度、计算或术语映射。
 
 ## 对话中已保存的首选项 {#saved-preferences-in-conversations}
 
