@@ -5,9 +5,9 @@ jira: KT-22106
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '2140'
+source-wordcount: '2123'
 ht-degree: 3%
 ---
 # 同事聊天入门 {#ui-guide}
@@ -264,10 +264,12 @@ Marketplace是插件的注册表，您可以从中浏览和安装。 在&#x200B;
 
 ### 管理内存
 
-内存让同事聊天可以记住您在不同对话中的首选项，因此随着时间的流逝，响应将保持相关性。 使用&#x200B;**[!UICONTROL 内存]**&#x200B;选项卡控制保留的内容。
+明确要求Co-worker Chat记住受支持的专业首选项和工作默认值。 在以后的对话中，同事会在相关时自动应用保存的首选项。
 
-1. 在“自定义项”页面上单击&#x200B;**[!UICONTROL 内存]**。
-1. 打开&#x200B;**[!UICONTROL 启用内存]**。 将其关闭以阻止跨会话记住同事聊天。
-1. 在&#x200B;**[!UICONTROL 存储的首选项]**&#x200B;下，查看保存了哪些同事聊天。 您可以编辑、删除或检查每个条目，并按类别筛选条目。
-1. 使用&#x200B;**[!UICONTROL 保存的记忆历史记录]**&#x200B;查看记忆更改的时间表。
+转到&#x200B;**[!UICONTROL 自定义设置]** > **[!UICONTROL 内存]**&#x200B;以查看已保存的内存、删除这些内存或在用户级别禁用内存。
 
+要编辑偏好设置，请让同事聊天在聊天中更新它。
+
+有关支持的示例和范围边界，请参阅[Co-worker中的内存](/help/customizations/memory/what-is-memory.md)。
+
+<!-- Draft review: Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->

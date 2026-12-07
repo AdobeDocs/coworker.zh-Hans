@@ -4,9 +4,9 @@ description: 设置Adobe CX Enterprise Coworker Chat以分析Customer Journey An
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1ab2ef6014d3e64e264b46e5a0c43653fe36bbea
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '2220'
+source-wordcount: '2208'
 ht-degree: 4%
 ---
 # 开始使用同事聊天分析数据
@@ -42,7 +42,7 @@ ht-degree: 4%
 
 1. 在Co-worker中，在左边栏中选择&#x200B;[!UICONTROL **自定义**]。
 
-1. 选择&#x200B;[!UICONTROL **集成**]&#x200B;选项卡，然后确保&#x200B;[!UICONTROL **cja-mcp**]&#x200B;和&#x200B;[!UICONTROL **aa-mcp**]&#x200B;在已连接的服务器列表中可用。
+1. 在&#x200B;[!UICONTROL **集成**]&#x200B;选项卡Select，然后确保已连接的服务器列表中有&#x200B;[!UICONTROL **cja-mcp**]&#x200B;和&#x200B;[!UICONTROL **aa-mcp**]。
 
    使用搜索字段可快速筛选可用集成的列表。
 
@@ -60,7 +60,7 @@ ht-degree: 4%
 
 ### 决定您要使用的数据视图或报表包
 
-告诉同事您要回答的问题类型，并询问您有权访问哪些数据视图或报告包来提供该信息。 您还可以[将您的数据视图或报表包设置为内存中的首选项](#add-a-data-view-or-report-suite-preference-in-memory)。
+告诉同事您要回答的问题类型，并询问您有权访问哪些数据视图或报告包来提供该信息。 您还可以[将报表默认值保存在内存](#add-a-data-view-or-report-suite-preference-in-memory)中。
 
 **您：**
 
@@ -94,15 +94,15 @@ ht-degree: 4%
 
 >[!ENDSHADEBOX]
 
-### 在内存中添加数据视图或报表包首选项
+### 保存报表默认值 {#add-a-data-view-or-report-suite-preference-in-memory}
 
-Co-worker Chat包含内存功能，允许您访问跨越所有聊天的信息。 最好将您首选的数据视图或报表包作为首选项添加到同事的内存中。
+明确要求Co-worker Chat记住您的默认数据视图或报表包。 例如，要求它记住您的默认数据视图为`Customer lifecycle`。
 
-1. 在“同事聊天”的左侧导航栏中，选择“内存”图标。
+您还可以请求数据集、维度和过滤器的首选项。 Co-worker会评估每个请求的首选项是否有效。
 
-1. 在“内存”页面的&#x200B;[!UICONTROL **存储的首选项**]&#x200B;部分中，指定您希望Co-worker Chat在聊天中使用的一个或多个数据视图或报表包。
+当同事保存首选项时，在聊天中查看确认卡或通知。 在以后的对话中，同事会在相关时应用保存的默认值。
 
-   左边栏中的![内存部分](../../assets/coworker-memory.png)
+保存的首选项不会授予数据访问权限或定义量度。 有关支持的首选项和排除项，请参阅[Co-worker中的内存](/help/customizations/memory/what-is-memory.md)。
 
 ## 示例：查找客户流失的位置
 
@@ -153,7 +153,7 @@ Co-worker Chat包含内存功能，允许您访问跨越所有聊天的信息。
 | Sessions | 137,476 | 45.0%查看产品 | 55%的访客没有浏览产品 |
 | 产品查看次数 | 61,845 | 添加到购物车的55.0% | 45%浏览但未添加 |
 | 购物车加货次数 | 34,045 | 购买16.4% | 83.6%放弃购物车 |
-| 购买 | 5,582 | — | — |
+| 购买 | 5,582 | – | – |
 
 **重要发现：要购买的购物车是您最大的漏洞**
 

@@ -4,9 +4,9 @@ description: 使用Adobe CX Enterprise Coworker Chat分析Customer Journey Analy
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 3cfee4503efc246c105156e3b99260912eb74d49
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '1436'
+source-wordcount: '1407'
 ht-degree: 1%
 ---
 
@@ -93,7 +93,7 @@ Co-worker Chat可以执行以前仅在Analysis Workspace中才有的高级数据
   * 命名验证数据时要比较的特定报表包和数据视图。
   * 首先完成分析，然后让同事聊天将分析保存为技能，为分析提供一个清楚的描述性名称，并指出您计划重复使用分析的频率。
 
-* 将标准方向添加到“同事聊天”内存。 例如，如果始终使用来自相同数据视图或报表包的数据，请将其添加到内存中。 有关详细信息，请参阅使用同事聊天开始分析数据中的[在内存中添加数据视图或报告包首选项](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory)。
+* 明确要求Co-worker Chat记住您的默认数据视图或报表包，以便将来进行相关对话。 请参阅[保存报表默认值](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory)。
 
 ## 后续步骤
 

@@ -11,18 +11,15 @@ role:
   - Leader
 level: Beginner
 doc-type: Tutorial
-duration: 262
 jira: UGP-22688
-source-git-commit: 2d4922c334bcc2ec93dec46098a9c021623034ad
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '711'
+source-wordcount: '668'
 ht-degree: 0%
 ---
 # 使用[!DNL Coworker]计划数字营销活动发布
 
-为新资产规划数字发布通常意味着吸引可能需要几周时间的分析、受众、创意和Web团队参与。 在此视频中，了解Adobe Enterprise Co-worker如何通过一次对话为迈阿密的新资产规划数字发布计划。 同事从第一条消息中了解目标和历史，将第一方Experience Platform数据与Semrush的实时市场情报相结合，然后构建受众、客户历程、内容实验和登陆页面，同时治理、同意和业务规则在需要时通过人工审查保持有效。
-
->[!VIDEO](https://video.tv.adobe.com/v/3503881?captions=chi_hans&learn=on)
+为新资产规划数字发布通常意味着协调分析、受众、创意和Web团队。 通过一次对话了解Adobe CX Enterprise Coworker如何计划在迈阿密为新资产推出数字发布。 将Experience Platform数据与来自[!DNL SEMrush]的市场情报相结合，以构建受众、历程、内容实验和登陆页面。 在整个发布过程中将治理、同意、业务规则和人工审查保留在适当位置。
 
 ## 优先考虑您的工作并阐明目标
 
@@ -72,13 +69,13 @@ ht-degree: 0%
 * 生成推荐并设置具有两个变体的试验：变体A（理性）和变体B（情感）。
 * 在Journey Optimizer中配置所有内容，然后在Adobe Experience Manager中构建优惠登陆页面。
 
-## 使用长期内存测量结果
+## 衡量促销活动结果 {#measure-results-with-long-term-memory}
 
-启动后几周，Co-worker会使用长期内存检查营销活动的运行方式：
+启动几周后，返回营销活动对话以检查营销活动的效果。
 
-* 针对对话中早期的相同基准促销活动测量结果，它从未丢失线程。
-* 允许您在治理和业务规则保持有效的同时运行复杂的多系统启动。
-* 让人工审阅在需要时随时可用，并在Adobe Workfront中将任务标记为完成。
+提供分析所需的活动和基准详细信息。 保存的内存首选项不会保留整个活动工作流或自动监视其性能。
+
+有关保存的首选项和对话历史记录之间的区别，请参阅[同事的内存](/help/customizations/memory/what-is-memory.md#memory-vs-conversation-history)。
 
 ## 为什么同事对B2C营销很重要
 

@@ -4,9 +4,9 @@ description: 以简单的语言（从一般到具体）咨询同事讨论您的�
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 3cfee4503efc246c105156e3b99260912eb74d49
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '1042'
+source-wordcount: '1029'
 ht-degree: 2%
 ---
 
@@ -36,7 +36,7 @@ ht-degree: 2%
 
 1. 登录到同事。
 
-1. 选择&#x200B;**[!UICONTROL 新聊天]**。
+1. Select **[!UICONTROL 新聊天]**。
 
 1. 在文本字段中，询问有关内容的问题。 例如：
 
@@ -121,7 +121,7 @@ Content Analytics跟踪两种类型的内容：资源和体验。 每个报表�
 * 命名要分析的量度和日期范围，如上一季度收入。
 * 指定要比较的区段、受众或渠道。
 * 当您想知道内容表现如何时，请咨询内容属性，例如图像、主题或消息，而不是单个文件。
-* 如果您始终分析同一数据视图，请将您的首选数据视图添加到同事聊天内存中。 请参阅[在内存中添加数据视图或报表包首选项](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory)。
+* 明确要求Co-worker Chat记住您的默认数据视图。 请参阅[保存报表默认值](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory)。
 
 ## 后续步骤
 
