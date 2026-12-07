@@ -5,9 +5,9 @@ jira: KT-22106
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '2140'
+source-wordcount: '2123'
 ht-degree: 3%
 ---
 # 同事聊天入门 {#ui-guide}
@@ -41,7 +41,7 @@ ht-degree: 3%
 
 使用您的Adobe凭据登录到[!DNL Coworker]。
 
-1. 使用您的Adobe ID [登录](https://experienceleague.adobe.com/zh-hans/docs/core-services/interface/experience-cloud#sign-in-to-cx-enterprise)到CX Enterprise。
+1. 使用您的Adobe ID [登录](https://experienceleague.adobe.com/en/docs/core-services/interface/experience-cloud#sign-in-to-cx-enterprise)到CX Enterprise。
 
    登录后，您可以从[!DNL CX Enterprise]应用程序菜单或使用直接链接打开[!DNL Coworker]：
 
@@ -53,7 +53,7 @@ ht-degree: 3%
 
 ## 了解同事聊天的基础知识
 
->[!VIDEO](https://video.tv.adobe.com/v/3498575?captions=chi_hans&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3498558?learn=on)
 
 ## 指定您的同事首选项 {#preferences}
 
@@ -64,7 +64,7 @@ ht-degree: 3%
 | 设置/选项 | 使用它可以 |
 | --- | --- |
 | 帐户名称和电子邮件 | 确认用于登录的Adobe帐户。 |
-| **[!UICONTROL 通知]** （铃铛图标） | 查看您的[通知](https://experienceleague.adobe.com/zh-hans/docs/core-services/interface/features/account-preferences#subscribe-to-notifications-in-experience-cloud)。 |
+| **[!UICONTROL 通知]** （铃铛图标） | 查看您的[通知](https://experienceleague.adobe.com/en/docs/core-services/interface/features/account-preferences#subscribe-to-notifications-in-experience-cloud)。 |
 | **[!UICONTROL 主题]** | 在浅色和深色主题之间切换。 |
 | **[!UICONTROL 应用设置]** | 查看帐户详细信息和工作区设置。 |
 | **[!UICONTROL 首选项]** | 打开您的帐户[首选项](https://experienceleague.adobe.com/zh-hans/docs/core-services/interface/features/account-preferences)。 箭头指示页面在Co-worker外部打开。 |
@@ -219,7 +219,7 @@ Chat同事会实时显示其工作，然后返回答案。 响应可能包括其
 技能是“同事聊天”在应用时自动使用的专用功能。 您也可以在聊天中键入&#x200B;**/**&#x200B;以自己开始一项技能。 “**[!UICONTROL 技能]**”选项卡列出了所有已安装的技能。
 
 1. 在&#x200B;**[!UICONTROL 技能]**&#x200B;选项卡上，单击&#x200B;**[!UICONTROL 添加技能]**&#x200B;以从新来源安装技能。
-1. 在&#x200B;**[!UICONTROL 搜索]**&#x200B;中输入名称以查找技能。
+1. 在&#x200B;**[!UICONTROL 搜索]**中输入名称以查找技能。
 使用视图切换可在网格和列表布局之间切换。
 1. Select是一种技能，用于查看Co-worker Chat使用插件时它所属的插件及其包含的文件。
 
@@ -264,10 +264,12 @@ Marketplace是插件的注册表，您可以从中浏览和安装。 在&#x200B;
 
 ### 管理内存
 
-内存让同事聊天可以记住您在不同对话中的首选项，因此随着时间的流逝，响应将保持相关性。 使用&#x200B;**[!UICONTROL 内存]**&#x200B;选项卡控制保留的内容。
+明确要求Co-worker Chat记住受支持的专业首选项和工作默认值。 在以后的对话中，同事会在相关时自动应用保存的首选项。
 
-1. 在“自定义项”页面上单击&#x200B;**[!UICONTROL 内存]**。
-1. 打开&#x200B;**[!UICONTROL 启用内存]**。 将其关闭以阻止跨会话记住同事聊天。
-1. 在&#x200B;**[!UICONTROL 存储的首选项]**&#x200B;下，查看保存了哪些同事聊天。 您可以编辑、删除或检查每个条目，并按类别筛选条目。
-1. 使用&#x200B;**[!UICONTROL 保存的记忆历史记录]**&#x200B;查看记忆更改的时间表。
+转到&#x200B;**[!UICONTROL 自定义设置]** > **[!UICONTROL 内存]**&#x200B;以查看已保存的内存、删除这些内存或在用户级别禁用内存。
 
+要编辑偏好设置，请让同事聊天在聊天中更新它。
+
+有关支持的示例和范围边界，请参阅[Co-worker中的内存](/help/customizations/memory/what-is-memory.md)。
+
+<!-- Draft review: Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->
