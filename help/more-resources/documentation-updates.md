@@ -4,14 +4,20 @@ description: 请参阅CX Enterprise Coworker文档中的新增文章和更新视
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: c29ae8ac2b69dd3d5e52529875a9224cb697ebee
+source-git-commit: aedbc4586f5f8ce5856c1afc56e7579baac471ff
 workflow-type: tm+mt
-source-wordcount: '539'
+source-wordcount: '579'
 ht-degree: 1%
 ---
 # 文档更新 {#documentation-updates}
 
 使用本页可在CX Enterprise Coworker文档中查找新增的和显着更新的内容。 按月列出更新，最新更新排在首位。 有关团队同事的产品更改，请参阅[团队同事发行说明](../coworker-for-teams/release-notes.md)。
+
+## 2026年12月 {#dec-2026}
+
+**2026年12月8日**
+
+* 已更新：[同事聊天工作流](../chat/use-cases/workflows.md)。 “编排的营销活动”部分（现在称为“Journey Optimizer编排的营销活动”）列出了编排的营销活动工作流技能，该技能取代了编排的营销活动列表、编排的营销活动获取以及编排的营销活动工作流呈现器技能。
 
 ## 2026 年 11 月 {#nov-2026}
 
