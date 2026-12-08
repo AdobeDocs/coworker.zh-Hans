@@ -11,9 +11,9 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 08b78e73c4ae2442996a0c20f9b9ea628ece287f
+source-git-commit: f0c0539e2910250953f9a09ed0c42490a8f2677a
 workflow-type: tm+mt
-source-wordcount: '1131'
+source-wordcount: '1462'
 ht-degree: 0%
 ---
 <!--
@@ -61,36 +61,66 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 1. 打开配置文件菜单，然后选择&#x200B;**[!UICONTROL 管理员设置]**。
 1. Select **[!UICONTROL 积分]**。
 
-   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
+   **[!UICONTROL 积分]**&#x200B;页面打开，其中包含两个选项卡：**[!UICONTROL 概述]**&#x200B;和&#x200B;**[!UICONTROL 积分使用情况]**。
 
-<!-- FLAG: The PRD uses "Admin Settings > Credits > Credit usage". The demo used "Credit management". Confirm the card, page, and tab names. -->
+   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
 
 ## 查看信用使用情况 {#view-credit-usage}
 
 使用视图可监控您的组织和每个用户的消耗量。 使用情况数据会在四小时内刷新，因此最近的活动可能尚未显示。
 
-1. 打开信用管理。 有关说明，请参阅[打开信用管理](#open-credit-management)。
-1. 查看组织摘要，其中显示：
+1. [打开信用管理](#open-credit-management)。
 
-   * **[!UICONTROL 已许可]：**&#x200B;合同中包含的积分。
-   * **[!UICONTROL 已使用]：**&#x200B;贵组织已使用的同事积分。
-   * **[!UICONTROL 可用]：**&#x200B;剩余的积分（许可减已使用）。
-   * **[!UICONTROL 使用情况%]：**&#x200B;您已使用的许可积分的份额。
-   * **合同期：**&#x200B;合同的开始日期和结束日期。
+   ![显示合同使用情况、选定期间使用情况和使用情况图表的“积分”页。](./assets/credits-overview.png)
+
+1. 单击&#x200B;**[!UICONTROL 概述]**。
+1. 从第一个下拉菜单中Select句点类型，例如&#x200B;**[!UICONTROL 月]**。
+1. 使用箭头或第二个下拉菜单Select句点。
+
+   所有日期均采用UTC格式。 页面显示数据运行的日期。
+
+1. 查看&#x200B;**[!UICONTROL 合同使用情况]**，其中显示您在整个合同期间的使用情况。
+
+   * 进度条显示合同积分总数中使用的积分，例如，已使用40,000个积分中的3,297个(8%)以及剩余的积分。
+   * 状态指示器显示您是否处于限制内，例如&#x200B;**[!UICONTROL 在限制内]**。
+   * 数据源（**[!UICONTROL 许可证使用情况]**）以及上次更新的日期和时间显示在进度条下方。
+
+1. 查看选定期间的摘要卡片。
+
+   * **[!UICONTROL 合同积分]**&#x200B;显示合同中包含的积分以及合同期间的开始和结束日期。
+   * **[!UICONTROL 已使用]**&#x200B;显示选定期间使用的积分，并与上一个期间进行比较。
+   * **[!UICONTROL 剩余]**&#x200B;显示合同中剩余的积分，以及选定期间的每日平均使用情况。
 
    在许可证开始日期的周年日重置已使用的积分。 未使用的积分不会结转。
 
-   <!-- FLAG: Confirm exact UI labels (PRD: Licensed, Consumed, Available, Usage %, contract start/end). Demo used "total license credits", "credits used", "remaining credits". -->
+1. 查看使用情况图表。
 
-1. 查看一段时间内的信用使用情况。 在每月视图和累积视图之间切换，并选择3、6或12个月的时段或自定义范围。 累积视图会显示许可积分行，以便您能够了解自己的合同是否进展顺利。
+   * **[!UICONTROL 累计使用量]**&#x200B;显示选定期间使用的积分运行总数。
+   * **[!UICONTROL 每日使用情况]**&#x200B;显示选定期间每天使用的积分。 虚线显示每日平均值。
+   * **[!UICONTROL 每月总计]**&#x200B;显示合同期每个月使用的积分。 Select每月查看一次。 如果合同期刚过第一个月，则第一个月只能涵盖该月的一部分。
 
-   <!-- FLAG: PRD V4 is marked Done and describes the monthly/cumulative toggle and periods. Confirm default view. The demo also mentioned daily usage. -->
+   <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
 
-1. 查看用户表，了解每个用户本月使用了多少积分、他们的限制以及使用的限制百分比。 您可以搜索、排序和筛选表，并将其导出为CSV文件。 该表显示上次更新数据的时间。
+1. 单击&#x200B;**[!UICONTROL 信用使用情况]**。
+1. 查看用户表。
 
-   <!-- FLAG: PRD V1 lists columns user, credits this month, limit, % of limit. Confirm final columns and filters (PRD says filter by group, status, date, but groups aren't in the December release). -->
+   此页面显示使用情况重置的日期以及上次更新限制的日期和时间。 该表具有以下列。
+
+   * **[!UICONTROL 用户]**&#x200B;显示每个用户的名称和电子邮件地址。 单击列标题可对表进行排序。
+   * **[!UICONTROL 本月积分]**&#x200B;显示用户本月使用的积分。
+   * **[!UICONTROL 每月限制]**&#x200B;显示用户的限制，如果用户免除，则为&#x200B;**[!UICONTROL 无限制]**。
+   * 限制&#x200B;**的**%显示用户已使用的限制的百分比，并带有进度条。
+   * **[!UICONTROL 状态]**&#x200B;显示用户是&#x200B;**[!UICONTROL 活动]**、**[!UICONTROL 非活动]**，还是已达到限制（**[!UICONTROL 已达到限制]**）。
+
+   该表上方的计数器显示列出的用户数，例如126个中的50个。 若要查找用户，请在&#x200B;**[!UICONTROL 搜索]**&#x200B;中输入名称或电子邮件地址。
+
+   <!-- FLAG: Confirm whether the table can be filtered or exported as a CSV file (PRD V1), and whether the 50 of 126 counter means paging or a loaded subset. Groups aren't in the December release. -->
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
+
+要转到限制设置，请在&#x200B;**[!UICONTROL 概述]**&#x200B;选项卡上选择&#x200B;**[!UICONTROL 管理限制]**。
+
+<!-- FLAG: Confirm where Manage limits leads. -->
 
 >[!NOTE]
 >
@@ -98,17 +128,26 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 
 ## 设置每月信用额度 {#set-credit-limits}
 
-设置每月信用额度以控制每个用户可以花费的信用额度。 您可以为一个用户、选定的用户或列出的所有用户设置限制。 限制在每个日历月(UTC)月初重置，独立于您的合同期。
+设置每月信用额度以控制每个用户可以花费的信用额度。 您可以为一个用户、选定的用户或所有用户设置限制。 限制在每个日历月(UTC)月初重置，独立于您的合同期。 **[!UICONTROL 信用使用情况]**&#x200B;选项卡显示下次重置的日期。
 
-1. 打开信用管理。 有关说明，请参阅[打开信用管理](#open-credit-management)。
-1. 打开用户列表。
+1. [打开信用管理](#open-credit-management)。
+1. 单击&#x200B;**[!UICONTROL 信用使用情况]**。
 
-   该列表包括有权访问同事的用户和技术（服务）帐户。 从同事中阻止的用户不符合条件，因此不会获得积分。
+   ![信用使用情况选项卡，显示用户表及其每月限制和“为所有用户设置限制”按钮。](./assets/credit-usage.png)
 
-   <!-- FLAG: Confirm the name of the control or tab for limits. PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
+   该表列出了有权访问Co-worker的用户和技术（服务）帐户。 从同事中阻止的用户不符合条件，因此不会获得积分。
 
-1. Select一个或多个用户。 如果您的组织拥有许多用户，请使用搜索或筛选器来查找这些用户。
-1. Select **[!UICONTROL 设置限制]**，然后选择以下选项之一：
+   <!-- FLAG: PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
+
+1. Select用户可为其设置限制。
+
+   * 要选择一个用户，请单击该用户的行中的编辑图标。
+   * 要选择多个用户，请选中每个用户旁边的复选框，然后单击&#x200B;**[!UICONTROL 设置限制]**。 若要查找用户，请在&#x200B;**[!UICONTROL 搜索]**&#x200B;中输入名称或电子邮件地址。
+   * 要选择所有用户，请单击&#x200B;**[!UICONTROL 设置所有用户的限制]**。
+
+   <!-- FLAG: The screenshot shows the row edit icon, the row checkboxes, and Set limit for all users, but not the dialog that opens or a Set limit button after you select rows. Confirm the labels and flow for each entry point. -->
+
+1. 选择下列选项之一。
 
    * **[!UICONTROL 建议的限制]：**&#x200B;同事计算每个用户的每月限制。 有关详细信息，请参阅[建议限制的计算方式](#suggested-limit)。
    * **[!UICONTROL 自定义限制]：**&#x200B;输入选定用户每月可以花费的积分数。 例如，输入100可将每个月选定的50个用户限制为100个积分。 输入0以允许用户打开同事，但阻止他们提交提示。
@@ -119,7 +158,7 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 1. 查看所选内容的摘要。
 1. 选择&#x200B;**[!UICONTROL 应用]**。
 
-   用户列表显示每个选定用户的每月限制。 新用户从首次使用获得默认限制（如果设置）。
+   现在，用户列表会显示每个选定用户的每月限制。 新用户从首次使用获得默认限制（如果设置）。
 
    <!-- TODO: Add screenshot of the limit options and review summary. -->
 
