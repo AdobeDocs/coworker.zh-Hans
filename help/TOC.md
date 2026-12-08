@@ -6,15 +6,16 @@ description: 了解CX Enterprise中的人工智能工具。 在CX Enterprise中�
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 3df5fbd423e34510c5f14ef0a2a15150c3e47586
+source-git-commit: e167603842a094cd560d6f3956c17f4fab9000d7
 workflow-type: tm+mt
-source-wordcount: '418'
+source-wordcount: '420'
 ht-degree: 20%
 ---
 
 # CX Enterprise Coworker {#content}
 
 - [同事指南](home.md)
+- [全球就绪性](/help/global-readiness.md)
 - [适用于AI平台的Adobe CX Enterprise Coworker](/help/ai-platforms.md)
 - 管理 {#administration}
   - [同事的访问控制](./administration/access-control.md)
