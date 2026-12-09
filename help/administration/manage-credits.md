@@ -11,7 +11,7 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f0c0539e2910250953f9a09ed0c42490a8f2677a
+source-git-commit: 768beb1306ea894b352230c2e3cd7f243ff7b199
 workflow-type: tm+mt
 source-wordcount: '1462'
 ht-degree: 0%
@@ -58,8 +58,8 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 ## 打开信用管理 {#open-credit-management}
 
 1. 打开同事体验。 有关说明，请参阅[登录到同事](/help/chat/ui-guide.md#sign-in)。
-1. 打开配置文件菜单，然后选择&#x200B;**[!UICONTROL 管理员设置]**。
-1. Select **[!UICONTROL 积分]**。
+1. 打开配置文件菜单，然后单击&#x200B;**[!UICONTROL 管理员设置]**。
+1. 单击&#x200B;**[!UICONTROL 积分]**。
 
    **[!UICONTROL 积分]**&#x200B;页面打开，其中包含两个选项卡：**[!UICONTROL 概述]**&#x200B;和&#x200B;**[!UICONTROL 积分使用情况]**。
 
@@ -118,7 +118,7 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
 
-要转到限制设置，请在&#x200B;**[!UICONTROL 概述]**&#x200B;选项卡上选择&#x200B;**[!UICONTROL 管理限制]**。
+要转到限制设置，请在&#x200B;**[!UICONTROL 概述]**&#x200B;选项卡上单击&#x200B;**[!UICONTROL 管理限制]**。
 
 <!-- FLAG: Confirm where Manage limits leads. -->
 
@@ -156,7 +156,7 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
    <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
 
 1. 查看所选内容的摘要。
-1. 选择&#x200B;**[!UICONTROL 应用]**。
+1. 单击&#x200B;**[!UICONTROL 应用]**。
 
    现在，用户列表会显示每个选定用户的每月限制。 新用户从首次使用获得默认限制（如果设置）。
 
