@@ -4,14 +4,22 @@ description: 了解Adobe CX Enterprise Coworker中的版本和功能更新。 �
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 9795a61218158b212f4bee2cc8f6fdd44f12bcc7
+source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
 workflow-type: tm+mt
-source-wordcount: '239'
+source-wordcount: '281'
 ht-degree: 7%
 ---
 # 发行说明 {#release-notes}
 
 了解Adobe CX Enterprise Coworker的新增功能和更新。 按日期查看每个版本。
+
+## 2026年12月10 {#december-10-2026}
+
+管理同事积分并控制整个组织的使用情况。
+
+| 功能 | 描述 |
+| --- | --- |
+| 管理积分 | 管理员可以查看已签订合同、可用和已用信用额，监控组织和个人用户的使用情况，并设置每月信用限额。 了解有关[管理积分](/help/administration/manage-credits.md)的更多信息。 |
 
 ## 2026年12月7日 {#december-7-2026}
 

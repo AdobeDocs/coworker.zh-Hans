@@ -4,16 +4,20 @@ description: 请参阅CX Enterprise Coworker文档中的新增文章和更新视
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: aedbc4586f5f8ce5856c1afc56e7579baac471ff
+source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
 workflow-type: tm+mt
-source-wordcount: '579'
-ht-degree: 1%
+source-wordcount: '608'
+ht-degree: 0%
 ---
 # 文档更新 {#documentation-updates}
 
 使用本页可在CX Enterprise Coworker文档中查找新增的和显着更新的内容。 按月列出更新，最新更新排在首位。 有关团队同事的产品更改，请参阅[团队同事发行说明](../coworker-for-teams/release-notes.md)。
 
 ## 2026年12月 {#dec-2026}
+
+**2026年12月10日**
+
+* 新： [在同事中管理积分](../administration/manage-credits.md)。 管理员可以查看组织和用户信用使用情况，设置每月信用限制，并了解达到限制时的警报和强制措施。
 
 **2026年12月8日**
 
