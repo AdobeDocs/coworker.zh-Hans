@@ -12,9 +12,9 @@ product_v2:
     internal-label: Coworker
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
-source-git-commit: 44d80cde607adc9f8c688f85489dba2b932f0fbe
+source-git-commit: c0ab042cd5651c4af41d24c2ea4c27d9ab644049
 workflow-type: tm+mt
-source-wordcount: '220'
+source-wordcount: '216'
 ht-degree: 0%
 ---
 
@@ -31,7 +31,7 @@ ht-degree: 0%
 ## 另请参阅
 
 - [Journey Agent](https://experienceleague.adobe.com/zh-hans/docs/cx-enterprise-ai/experience-cloud-ai/agents/ajo-agent)，用于通过同事聊天提供的其他AJO AI功能，例如历程创建、分析和模拟。
-- Adobe Journey Optimizer文档中的[忠诚度挑战管理](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer/using/loyalty-challenges/loyalty-coworker-skills#loyalty-challenge-management){target="_blank"}。
-- Adobe Journey Optimizer文档中的[忠诚度分析](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer/using/loyalty-challenges/loyalty-coworker-skills#loyalty-data-insight){target="_blank"}，用于查询忠诚度积分、层级和收入指标。
-- [Journey Optimizer的同事技能](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer/using/get-started/ai-features#cx-coworker-skills){target="_blank"}，整个Journey Optimizer的同事技能概览。
+- Adobe Journey Optimizer文档中的[忠诚度挑战管理](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/loyalty-coworker-skills#loyalty-challenge-management){target="_blank"}。
+- Adobe Journey Optimizer文档中的[忠诚度分析](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/loyalty-coworker-skills#loyalty-data-insight){target="_blank"}，用于查询忠诚度积分、层级和收入指标。
+- [Journey Optimizer的同事技能](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker#cx-coworker-skills){target="_blank"}，整个Journey Optimizer的同事技能概览。
 - [更多同事聊天工作流](../workflows.md#loyalty)
