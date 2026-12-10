@@ -4,9 +4,9 @@ title: 创建电子邮件营销活动
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: d9f9e773182e0c733be6a3e546ba8d3de140e0b7
+source-git-commit: 2ceb60f43620f379feed75325d9b61ef2aa3aa31
 workflow-type: tm+mt
-source-wordcount: '1169'
+source-wordcount: '1168'
 ht-degree: 0%
 ---
 # 创建电子邮件营销活动 {#create-an-email-campaign}
@@ -124,25 +124,35 @@ _何时使用：您可能知道自己想要什么，但希望得到一点帮助�
 
 Select移动设备或桌面图标，以了解电子邮件在每种格式中的呈现方式并根据需要进行更改。
 
+![](./assets/create-an-email-campaign-5.png)
+
 **版本历史记录**
 
 单击版本历史记录图标可查看电子邮件的所有早期版本，并根据需要还原为一个版本。
+
+![](./assets/create-an-email-campaign-6.png)
 
 **生成图像和文本**
 
 Select图像或文本正文，然后单击AI图标以生成或重新生成内容。
 
-图像：输入提示，提示您创建或编辑图像。
+**图像**：输入提示以便为您创建或编辑图像。
 
-文本：使文本变短或变长，更新其音调，或者完全重写文本。 您还可以输入自定义说明。
+![](./assets/create-an-email-campaign-7.png)
+
+**文本**：使文本更短或更长，更新其音调，或完全重写它。 您还可以输入自定义说明。
+
+![](./assets/create-an-email-campaign-8.png)
 
 **在Adobe Express中编辑图像**
 
 使用Adobe Express在Co-worker for teams中编辑图像。 无论是否拥有许可证，您都可以使用该功能。
 
-拥有许可证的用户：您具有Adobe Express Web编辑器的完全访问权限，因此可以调整资源设置、使用Firefly生成内容、添加文本和应用其他自定义项。 有关完整的详细信息，请参阅[Adobe Express文档](https://helpx.adobe.com/cn/express/web.html)。
+![](./assets/create-an-email-campaign-9.png)
 
-没有许可证的用户：您可以使用以下任何工具：
+**拥有许可证的用户**：您拥有Adobe Express Web编辑器的完全访问权限，因此可以调整资源设置、使用Firefly生成内容、添加文本和应用其他自定义项。 有关完整的详细信息，请参阅[Adobe Express文档](https://helpx.adobe.com/express/web.html)。
+
+**没有许可证的用户**：您可以使用以下任何工具：
 
 * 调整图像大小
 * 删除背景
@@ -157,7 +167,7 @@ Select图像或文本正文，然后单击AI图标以生成或重新生成内容
 >
 >此时，您只能向自己发送测试电子邮件，一次只能发送一封电子邮件。
 
-![](./assets/create-an-email-campaign-5.png)
+![](./assets/create-an-email-campaign-10.png)
 
 ## 步骤6：启动营销活动
 
