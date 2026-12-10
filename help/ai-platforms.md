@@ -4,24 +4,15 @@ description: 了解适用于AI平台的Adobe CX Enterprise Coworker。 探索支
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 01937ab683ed4f3d5362842a8dce713832b83494
+source-git-commit: 30c33aa813480695bb70644348526027fa2ec185
 workflow-type: tm+mt
-source-wordcount: '2212'
+source-wordcount: '2157'
 ht-degree: 1%
 ---
 
 # 适用于AI平台的Adobe CX Enterprise Coworker
 
 使用适用于AI平台的Adobe CX Enterprise Coworker获取您已在使用的AI工具中的营销见解。 使用自然语言提问，无需切换工具。 查找每个平台中列为Adobe CX Enterprise Coworker的产品。
-
->[!IMPORTANT]
->
->[!DNL Real-Time CDP] MCPBeta于2027年1月31日结束。 在此日期之后，您无法再将MCP客户端连接到Beta服务器。
->
->若要继续使用[!DNL Real-Time CDP]，请使用[!DNL Adobe CX Enterprise Coworker for AI Platforms]。
->查看[!DNL Claude]、[!DNL ChatGPT]或[!DNL Microsoft Copilot]的[先决条件](#prerequisites)和[安装说明](#set-up-coworker)。
->
->此通知仅适用于[!DNL Real-Time CDP] MCP Beta，而不适用于[!DNL Adobe CX Enterprise Coworker]。
 
 在[设置同事](#set-up-coworker)中查找可用的平台及其设置说明。
 
@@ -34,7 +25,7 @@ ht-degree: 1%
 在AI平台中使用同事之前，请确认您具备以下条件。
 
 * 为您的组织配置的Adobe CX Enterprise Coworker，以及您在Adobe中拥有的对它的访问权限。
-* [Adobe CX Enterprise](https://business.adobe.com/cn/solutions/customer-experience-orchestration.html)应用程序之一。
+* [Adobe CX Enterprise](https://business.adobe.com/solutions/customer-experience-orchestration.html)应用程序之一。
 * 访问[设置同事](#set-up-coworker)中列出的AI平台。
 
 ## 数据访问和权限 {#data-access-and-permissions}
