@@ -150,7 +150,7 @@ Select图像或文本正文，然后单击AI图标以生成或重新生成内容
 
 ![](./assets/create-an-email-campaign-9.png)
 
-**拥有许可证的用户**：您拥有Adobe Express Web编辑器的完全访问权限，因此可以调整资源设置、使用Firefly生成内容、添加文本和应用其他自定义项。 有关完整的详细信息，请参阅[Adobe Express文档](https://helpx.adobe.com/express/web.html)。
+**拥有许可证的用户**：您拥有Adobe Express Web编辑器的完全访问权限，因此可以调整资源设置、使用Firefly生成内容、添加文本和应用其他自定义项。 有关完整的详细信息，请参阅[Adobe Express文档](https://helpx.adobe.com/cn/express/web.html)。
 
 **没有许可证的用户**：您可以使用以下任何工具：
 
