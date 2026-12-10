@@ -4,15 +4,24 @@ description: 了解适用于AI平台的Adobe CX Enterprise Coworker。 探索支
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 86f96b905c83d202ba5adbc0781582e96f61883e
+source-git-commit: 01937ab683ed4f3d5362842a8dce713832b83494
 workflow-type: tm+mt
-source-wordcount: '2157'
+source-wordcount: '2212'
 ht-degree: 1%
 ---
 
 # 适用于AI平台的Adobe CX Enterprise Coworker
 
 使用适用于AI平台的Adobe CX Enterprise Coworker获取您已在使用的AI工具中的营销见解。 使用自然语言提问，无需切换工具。 查找每个平台中列为Adobe CX Enterprise Coworker的产品。
+
+>[!IMPORTANT]
+>
+>[!DNL Real-Time CDP] MCPBeta于2027年1月31日结束。 在此日期之后，您无法再将MCP客户端连接到Beta服务器。
+>
+>若要继续使用[!DNL Real-Time CDP]，请使用[!DNL Adobe CX Enterprise Coworker for AI Platforms]。
+>查看[!DNL Claude]、[!DNL ChatGPT]或[!DNL Microsoft Copilot]的[先决条件](#prerequisites)和[安装说明](#set-up-coworker)。
+>
+>此通知仅适用于[!DNL Real-Time CDP] MCP Beta，而不适用于[!DNL Adobe CX Enterprise Coworker]。
 
 在[设置同事](#set-up-coworker)中查找可用的平台及其设置说明。
 
@@ -50,7 +59,7 @@ AI平台中的同事反映的数据和访问级别与您的Adobe身份相同。 
 
 ## 设置同事 {#set-up-coworker}
 
-选择可用的平台获取设置说明。 安装后，请尝试[示例提示](#example-prompts)。
+Select是一个可用于获取设置说明的平台。 安装后，请尝试[示例提示](#example-prompts)。
 
 * [Microsoft Copilot](#microsoft-365-copilot)
 * [ChatGPT](#chatgpt)
@@ -138,11 +147,11 @@ ChatGPT中的![Adobe CX Enterprise Coworker详细信息及“安装插件”按�
 
    ![突出显示自定义的克劳德导航。](./assets/ai-platforms/claude/claude-customize.png)
 
-1. 选择&#x200B;**[!UICONTROL 连接器]**，然后选择&#x200B;**[!UICONTROL 发现]**，并使用&#x200B;**[!UICONTROL 搜索]**&#x200B;来查找Adobe CX Enterprise Coworker。
+1. Select **[!UICONTROL 连接器]**，然后&#x200B;**[!UICONTROL 发现]**，并使用&#x200B;**[!UICONTROL 搜索]**&#x200B;查找Adobe CX Enterprise Coworker。
 
    ![Claude Customize页的Connectors选项卡高亮显示，Discover目录打开。](./assets/ai-platforms/claude/claude-connectors.png)
 
-1. 选择&#x200B;**[!UICONTROL Adobe CX Enterprise Coworker]**，然后选择&#x200B;**[!UICONTROL 连接到克劳德]**。
+1. Select **[!UICONTROL Adobe CX Enterprise Coworker]**，然后选择&#x200B;**[!UICONTROL 连接到克劳德]**。
 
    ![Claude中与Claude连接的Adobe CX Enterprise Coworker连接器详细信息突出显示。](./assets/ai-platforms/claude/claude-connect-coworker.png)
 
@@ -182,7 +191,7 @@ ChatGPT中的![Adobe CX Enterprise Coworker详细信息及“安装插件”按�
 
 1. 在[!DNL Gemini Enterprise]中，转到&#x200B;**[!UICONTROL 代理]**&#x200B;目录。
 1. 搜索Adobe CX Enterprise Coworker。
-1. 选择&#x200B;**[!UICONTROL Adobe CX Enterprise Coworker]**&#x200B;并输入提示以开始。
+1. Select **[!UICONTROL Adobe CX Enterprise Coworker]**，并输入提示以开始操作。
 
 有关想法，请探索[主要用例](#key-use-cases)和[示例提示](#example-prompts)。
 
@@ -238,7 +247,7 @@ ChatGPT中的![Adobe CX Enterprise Coworker详细信息及“安装插件”按�
 
    ![使用OAuth2授权代码身份验证和协同工作服务器地址的IBM watsonx Orchestrate连接设置。](./assets/ai-platforms/ibm/ibm-add-connection.png){width="700"}
 
-1. 选择&#x200B;**[!UICONTROL PKCE]**&#x200B;和&#x200B;**[!UICONTROL 成员凭据]**，然后选择&#x200B;**[!UICONTROL 下一步]**。
+1. Select **[!UICONTROL PKCE]**&#x200B;和&#x200B;**[!UICONTROL 成员凭据]**，然后选择&#x200B;**[!UICONTROL 下一步]**。
 1. 完成&#x200B;**[!UICONTROL 配置实时环境]**，然后选择&#x200B;**[!UICONTROL 完成]**&#x200B;以保存连接。
 
 <!-- Confirm the customer process for obtaining OAuth settings before publication. -->
@@ -248,8 +257,8 @@ ChatGPT中的![Adobe CX Enterprise Coworker详细信息及“安装插件”按�
 添加成员凭据以验证与您的Adobe身份的连接。
 
 1. 转到&#x200B;**[!UICONTROL 设置]** > **[!UICONTROL 成员凭据]**，然后选择&#x200B;**[!UICONTROL 添加成员凭据]**。
-1. 选择您的同事连接并继续&#x200B;**[!UICONTROL 设置凭据]**。
-1. 选择&#x200B;**[!UICONTROL 连接并保存]**，然后在出现提示时使用您的Adobe凭据登录。
+1. Select您的同事连接，然后继续&#x200B;**[!UICONTROL 设置凭据]**。
+1. Select **[!UICONTROL 连接并保存]**，然后在出现提示时使用您的Adobe凭据登录。
 1. 返回到[!DNL IBM watsonx Orchestrate]并确认您的凭据已成功添加。
 
 #### 注册MCP服务器 {#ibm-register-server}
@@ -266,7 +275,7 @@ ChatGPT中的![Adobe CX Enterprise Coworker详细信息及“安装插件”按�
    | [!UICONTROL MCP服务器URL] | `https://mcp.coworker.experience.adobe.io` |
    | [!UICONTROL Connection] | 您已验证的同事连接。 |
 
-1. 选择&#x200B;**[!UICONTROL 注册]**&#x200B;并等待服务器注册和工具导入完成。
+1. Select **[!UICONTROL 注册]**&#x200B;并等待服务器注册和工具导入完成。
 
    ![IBM watsonx Orchestrate使用Streamable HTTP传输和经过身份验证的连接注册协作服务器。](./assets/ai-platforms/ibm/ibm-register-mcp.png){width="700"}
 
@@ -276,8 +285,8 @@ ChatGPT中的![Adobe CX Enterprise Coworker详细信息及“安装插件”按�
 
 1. 转到&#x200B;**[!UICONTROL 活动清单]** > **[!UICONTROL 代理]**&#x200B;并打开要配置的代理。
 1. 在&#x200B;**[!UICONTROL 生成]**&#x200B;中，选择&#x200B;**[!UICONTROL 工具]**，然后选择&#x200B;**[!UICONTROL 添加工具]**。
-1. 选择&#x200B;**[!UICONTROL MCP服务器]**&#x200B;并从已注册的Co-worker服务器中查找工具。
-1. 选择您需要的同事工具，然后选择&#x200B;**[!UICONTROL 添加到代理]**。
+1. Select **[!UICONTROL MCP服务器]**，并从已注册的Co-worker服务器中查找工具。
+1. Select所需的辅助工具，然后选择&#x200B;**[!UICONTROL 添加到代理]**。
 1. 在&#x200B;**[!UICONTROL 草稿预览]**&#x200B;中输入提示并查看响应以确认连接是否正常工作。
 
 有关想法，请探索[主要用例](#key-use-cases)和[示例提示](#example-prompts)。
@@ -330,7 +339,7 @@ ChatGPT中的![Adobe CX Enterprise Coworker详细信息及“安装插件”按�
 
    ![数据库Genie One中的Co-worker连接器显示“已连接”状态、可用工具和工具审批设置。](./assets/ai-platforms/databricks/databricks-connectors.png){width="700"}
 
-1. 选择&#x200B;**[!UICONTROL 新建聊天]**&#x200B;并输入提示，如“使用Adobe同事，列出已发布的受众”。
+1. Select **[!UICONTROL 新聊天]**&#x200B;并输入提示，如“使用Adobe Co-worker，列出已发布的受众”。
 
 有关想法，请探索[主要用例](#key-use-cases)和[示例提示](#example-prompts)。
 
