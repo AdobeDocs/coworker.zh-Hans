@@ -4,14 +4,16 @@ description: 了解如何在Adobe CX Enterprise Coworker中查看信用使用情
 last-substantial-update: '2026-12-02T00:00:00.000Z'
 level: Beginner
 role: Admin
-hide: true
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
+feature_v2:
+  - id: 581cd6ce-99bf-5c0a-91a6-4c785bc9bf93
+    internal-label: Admin settings
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 768beb1306ea894b352230c2e3cd7f243ff7b199
+source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
 workflow-type: tm+mt
 source-wordcount: '1462'
 ht-degree: 0%
@@ -109,7 +111,7 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
    * **[!UICONTROL 用户]**&#x200B;显示每个用户的名称和电子邮件地址。 单击列标题可对表进行排序。
    * **[!UICONTROL 本月积分]**&#x200B;显示用户本月使用的积分。
    * **[!UICONTROL 每月限制]**&#x200B;显示用户的限制，如果用户免除，则为&#x200B;**[!UICONTROL 无限制]**。
-   * 限制&#x200B;**的**%显示用户已使用的限制的百分比，并带有进度条。
+   * 限制&#x200B;]**的**[!UICONTROL %显示用户已使用的限制的百分比，并带有进度条。
    * **[!UICONTROL 状态]**&#x200B;显示用户是&#x200B;**[!UICONTROL 活动]**、**[!UICONTROL 非活动]**，还是已达到限制（**[!UICONTROL 已达到限制]**）。
 
    该表上方的计数器显示列出的用户数，例如126个中的50个。 若要查找用户，请在&#x200B;**[!UICONTROL 搜索]**&#x200B;中输入名称或电子邮件地址。
