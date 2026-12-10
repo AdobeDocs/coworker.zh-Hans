@@ -111,7 +111,7 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
    * **[!UICONTROL 用户]**&#x200B;显示每个用户的名称和电子邮件地址。 单击列标题可对表进行排序。
    * **[!UICONTROL 本月积分]**&#x200B;显示用户本月使用的积分。
    * **[!UICONTROL 每月限制]**&#x200B;显示用户的限制，如果用户免除，则为&#x200B;**[!UICONTROL 无限制]**。
-   * 限制&#x200B;]**的**[!UICONTROL %显示用户已使用的限制的百分比，并带有进度条。
+   * 限制&#x200B;**的**%显示用户已使用的限制的百分比，并带有进度条。
    * **[!UICONTROL 状态]**&#x200B;显示用户是&#x200B;**[!UICONTROL 活动]**、**[!UICONTROL 非活动]**，还是已达到限制（**[!UICONTROL 已达到限制]**）。
 
    该表上方的计数器显示列出的用户数，例如126个中的50个。 若要查找用户，请在&#x200B;**[!UICONTROL 搜索]**&#x200B;中输入名称或电子邮件地址。
