@@ -10,7 +10,7 @@ ht-degree: 1%
 ---
 # 使用SQL准备和管理数据
 
-使用Adobe CX Enterprise Coworker中的自然语言提示使用SQL准备和管理Adobe Experience Platform数据。 使用SQL数据准备在对话中生成、预览、优化、排除和安排[数据Distiller](https://experienceleague.adobe.com/en/docs/experience-platform/query/data-distiller/overview)查询。
+使用Adobe CX Enterprise Coworker中的自然语言提示使用SQL准备和管理Adobe Experience Platform数据。 使用SQL数据准备在对话中生成、预览、优化、排除和安排[数据Distiller](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/query/data-distiller/overview)查询。
 
 >[!AVAILABILITY]
 >
@@ -31,7 +31,7 @@ ht-degree: 1%
 
 Co-worker生成或更新SQL后，您可以继续对话以预览结果、优化查询、保存查询或安排其定期执行。
 
-有关使用同事界面的指导，请参阅[同事用户界面指南](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide)。
+有关使用同事界面的指导，请参阅[同事用户界面指南](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/ui-guide)。
 
 ## 支持的功能 {#supported-capabilities}
 
@@ -58,7 +58,7 @@ Co-worker生成或更新SQL后，您可以继续对话以预览结果、优化�
 
 在需要其他信息时，同事可以询问跟进问题，例如确定合适的数据集或确认时间表的时区。
 
-查询预览最多返回五行。 要直接在Experience Platform中运行和使用查询，请参阅[查询编辑器UI指南](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide)。
+查询预览最多返回五行。 要直接在Experience Platform中运行和使用查询，请参阅[查询编辑器UI指南](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/query/ui/user-guide)。
 
 <!-- To run a read-only query and retrieve more rows in Coworker, use [Execute Query](../data-insights/sql-execution.md). -->
 
@@ -116,7 +116,7 @@ Co-worker会返回生成的SQL，并可以运行查询来预览结果。
 
 已优化通过SQL创作功能生成的SQL。 您无需单独提交新生成的SQL以进行优化。
 
-有关SQL语法和支持的命令，请参阅[查询服务SQL引用](https://experienceleague.adobe.com/en/docs/experience-platform/query/sql/overview)。
+有关SQL语法和支持的命令，请参阅[查询服务SQL引用](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/query/sql/overview)。
 
 ### 诊断和修复SQL错误 {#diagnose-sql-errors}
 
@@ -159,7 +159,7 @@ Co-worker更正查询后，要求它运行查询并预览结果。
 
 ![确认计划SQL查询的同事响应，包括保存的模板、计划、时区、结束日期、计划状态和失败警报。](../../assets/sql-data-prep/schedule-query.png)
 
-有关查询计划、循环设置、输出数据集和警报的详细信息，请参阅[查询计划](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/query-schedules)。
+有关查询计划、循环设置、输出数据集和警报的详细信息，请参阅[查询计划](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/query/ui/query-schedules)。
 
 ## 后续步骤 {#next-steps}
 
@@ -170,7 +170,7 @@ Co-worker更正查询后，要求它运行查询并预览结果。
 
 有关底层数据Distiller和查询服务功能的更多信息，请参阅以下指南：
 
-- [数据Distiller概述](https://experienceleague.adobe.com/en/docs/experience-platform/query/data-distiller/overview)
-- [查询编辑器UI指南](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide)
-- [查询计划](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/query-schedules)
-- [查询服务SQL引用](https://experienceleague.adobe.com/en/docs/experience-platform/query/sql/overview)
+- [数据Distiller概述](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/query/data-distiller/overview)
+- [查询编辑器UI指南](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/query/ui/user-guide)
+- [查询计划](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/query/ui/query-schedules)
+- [查询服务SQL引用](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/query/sql/overview)
