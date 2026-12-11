@@ -1,9 +1,29 @@
 ---
 title: 在同事项目中生成实施核对清单
 description: 了解同事项目如何根据您的《实施指南》计划生成预填充的实施核对清单，以及您可以分配和跟踪的步骤。
-source-git-commit: 4d91397c769a76fba4f0ec1c3e86938a01fe2c6a
+feature: AI Tools
+role: Admin, User
+level: Intermediate
+doc-type: Feature Video
+last-substantial-update: 2026-12-11T00:00:00.000Z
+jira: KT-23120
+TQID: 'https://experienceleague.adobe.com/BTDrc2qgK6s2ucJytSkMKL4VDkmeJLT6lvmhxy6I5dY'
+product_v2:
+  - id: fdae8433-07cd-42e7-acce-738afe63f6bb
+    internal-label: Coworker
+feature_v2:
+  - id: 53154dd1-20f1-5a97-b9a7-235dbb8518a8
+    internal-label: Projects
+topic_v2:
+  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
+  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
+    internal-label: Customer experience
+  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
+    internal-label: Customer journeys
+source-git-commit: c06ed84c70b3461f418036c735250a75deee3a50
 workflow-type: tm+mt
-source-wordcount: '703'
+source-wordcount: '713'
 ht-degree: 0%
 ---
 
@@ -32,6 +52,9 @@ Adobe CX Enterprise Coworker可以在同事项目中生成一个实施核对清�
 
 * 在团队继续下一步之前，为需要签核的步骤引入批准审核。
 
+## 规划Customer Journey Analytics实施：分步计划
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510420/?learn=on&enablevpops)
 
 ## 开始之前
 
@@ -59,9 +82,9 @@ Adobe CX Enterprise Coworker可以在同事项目中生成一个实施核对清�
 
 1. 登录到同事。
 
-1. 在导航边栏中选择&#x200B;[!UICONTROL **项目**]。
+1. 导航边栏中的Select [!UICONTROL **项目**]。
 
-1. 选择&#x200B;[!UICONTROL **新建项目**]，然后选择与您的实施指南计划匹配的预定义行动手册。
+1. Select [!UICONTROL **新项目**]，然后选择与您的实施指南计划匹配的预定义行动手册。
 
    Co-worker可将您的计划转换为项目，该项目已为您路径预填充了排序的步骤。
 
