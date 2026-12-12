@@ -6,9 +6,9 @@ description: 了解CX Enterprise中的人工智能工具。 在CX Enterprise中�
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 75687e9280ae987f4b757d7330bb91f8fc8453ed
+source-git-commit: 7d6769679218c2f7f8d26aad30df051cbfeb54dc
 workflow-type: tm+mt
-source-wordcount: '426'
+source-wordcount: '427'
 ht-degree: 19%
 ---
 
@@ -129,6 +129,7 @@ ht-degree: 19%
   - [提示最佳实践](./coworker-for-teams/prompting-best-practices.md)
   - [C2PA 元数据](./coworker-for-teams/c2pa-metadata.md)
   - 连接器 {#connectors}
+    - {hide-from-toc}[BigQuery](./coworker-for-teams/connectors/bigquery.md)
     - [数据块](./coworker-for-teams/connectors/databricks.md)
     - [Hubspot](./coworker-for-teams/connectors/hubspot.md)
     - [Marketo Engage](./coworker-for-teams/connectors/marketo.md)
