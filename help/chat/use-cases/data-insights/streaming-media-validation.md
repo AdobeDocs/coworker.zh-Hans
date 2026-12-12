@@ -64,7 +64,7 @@ Adobe CX Enterprise Coworker包括“流媒体验证”技能，可检查您在E
 
 ## 规划、实施和验证流媒体实施
 
->[!VIDEO](https://video.tv.adobe.com/v/3510441/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3510451/?captions=chi_hans&learn=on&enablevpops)
 
 ## 开始之前
 
