@@ -54,7 +54,7 @@ Adobe CX Enterprise Coworker可以在同事项目中生成一个实施核对清�
 
 ## 规划Customer Journey Analytics实施：分步计划
 
->[!VIDEO](https://video.tv.adobe.com/v/3510420/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3510428/?captions=chi_hans&learn=on&enablevpops)
 
 ## 开始之前
 
