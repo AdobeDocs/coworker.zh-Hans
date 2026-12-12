@@ -6,10 +6,10 @@ description: 了解CX Enterprise中的人工智能工具。 在CX Enterprise中�
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: 75687e9280ae987f4b757d7330bb91f8fc8453ed
 workflow-type: tm+mt
-source-wordcount: '420'
-ht-degree: 20%
+source-wordcount: '426'
+ht-degree: 19%
 ---
 
 # CX Enterprise Coworker {#content}
@@ -57,6 +57,7 @@ ht-degree: 20%
     - 数据载入 {#data-onboarding}
       - {hide-from-toc}[与同事一起载入数据](./agents/data-onboarding-skill.md)
     - 数据管理 {#data-management}
+      - [使用SQL准备和管理数据](./chat/use-cases/data-management/sql-data-prep.md)
       - [管理数据湖保留](./chat/use-cases/data-management/manage-data-lake-retention.md)
     - 受众 {#audiences}
       - [评估平台运行状况并构建受众](./chat/use-cases/audiences/create-audience-from-natural-language.md)
