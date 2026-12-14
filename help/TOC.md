@@ -6,10 +6,10 @@ description: 了解CX Enterprise中的人工智能工具。 在CX Enterprise中�
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 7d6769679218c2f7f8d26aad30df051cbfeb54dc
+source-git-commit: 36c6e97902389c2e888fbfc103d240d40404d97e
 workflow-type: tm+mt
-source-wordcount: '427'
-ht-degree: 19%
+source-wordcount: '428'
+ht-degree: 20%
 ---
 
 # CX Enterprise Coworker {#content}
@@ -108,7 +108,7 @@ ht-degree: 19%
     - [管理组织的插件](./customizations/plugins/manage-plugins-for-your-org.md)
   - 外部连接器 {#external-connectors}
     - {hide-from-toc}[Amazon 广告](./customizations/external-connectors/amazon-ads.md)
-    - {hide-from-toc}[数据库精灵](./customizations/external-connectors/databricks-genie.md)
+    - {hide-from-toc}[数据库精灵One](./customizations/external-connectors/databricks-genie.md)
     - {hide-from-toc}[Google广告](./customizations/external-connectors/google-ads.md)
     - {hide-from-toc}[Google BigQuery](./customizations/external-connectors/google-bigquery.md)
     - {hide-from-toc}[Google云存储](./customizations/external-connectors/google-cloud-storage.md)
