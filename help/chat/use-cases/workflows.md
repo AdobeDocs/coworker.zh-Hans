@@ -4,9 +4,9 @@ title: 同事聊天工作流
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: ebffe28a03046081c1f76a5471861835ef2f50b2
+source-git-commit: d3d58b50079f047ebf3d8713fb0ed1a4431d01f7
 workflow-type: tm+mt
-source-wordcount: '9619'
+source-wordcount: '9613'
 ht-degree: 6%
 ---
 # 同事聊天工作流 {#use-cases}
@@ -308,8 +308,8 @@ Co-worker Chat允许您使用自然语言查询、分析和处理[!DNL Experienc
 **相关信息**
 
 * [Adobe Campaign入门](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/new/get-started){target="_blank"}提供了Adobe Campaign v8的概述。
-* [使用AI](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/new/ai-features){target="_blank"}概述Adobe Campaign v8中的同事和可用技能。
-* [在Campaign Web中使用人工智能](https://experienceleague.adobe.com/zh-hans/docs/campaign-web/v8/start/ai-features){target="_blank"}说明如何从Campaign Web打开同事，并列出建议的提示。
+* [同事](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/coworker){target="_blank"}概述了Adobe Campaign v8中的同事和可用技能。
+* [Campaign Web中的同事](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker){target="_blank"}说明如何从Campaign Web中打开同事，并列出建议的提示。
 
 ## 优化
 
