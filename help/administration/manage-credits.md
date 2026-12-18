@@ -13,7 +13,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 477028ca0c75dc784c285cbf48ac4e327ed1006d
+source-git-commit: 49c92158a719cb3239bb0f34e52c2980a535a829
 workflow-type: tm+mt
 source-wordcount: '1436'
 ht-degree: 0%
@@ -34,8 +34,6 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 >[!NOTE]
 >
 >信贷管理正在逐步推广。 如果您在&#x200B;**[!UICONTROL 管理员设置]**&#x200B;中未看到&#x200B;**[!UICONTROL 积分]**，则表明贵组织尚未拥有该积分。
-
-<!-- FLAG: PRD says the Credits page is shown only to allowlisted orgs (feature flag). Confirm the customer-facing wording of this note. -->
 
 ## 开始之前 {#before-you-begin}
 
@@ -65,8 +63,6 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 
    **[!UICONTROL 积分]**&#x200B;页面打开，其中包含两个选项卡：**[!UICONTROL 概述]**&#x200B;和&#x200B;**[!UICONTROL 分配]**。
 
-   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
-
 ## 查看信用使用情况 {#view-credit-usage}
 
 使用视图可监控您的组织和每个用户的消耗量。 使用情况数据会在两小时内刷新，因此可能尚未显示最近的活动。
@@ -93,7 +89,7 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
    * **[!UICONTROL 已使用]**&#x200B;显示选定期间使用的积分，并与上一个期间进行比较。 在&#x200B;**[!UICONTROL 年]**&#x200B;视图中，此卡片还显示每日平均使用情况。
    * 在&#x200B;**[!UICONTROL 月]**&#x200B;视图中，**[!UICONTROL 本月]**&#x200B;剩余的积分显示所选月剩余的积分。
 
-   积分每年获得许可。 在&#x200B;**[!UICONTROL 月]**&#x200B;和&#x200B;**[!UICONTROL 季度]**&#x200B;查看中，横幅说明每月金额为偶数拆分，只是建议而不是限制。 使用横幅来解释所选时段的剩余金额；它不表示信用额度。
+   积分每年获得许可。 在&#x200B;**[!UICONTROL 月]**&#x200B;和&#x200B;**[!UICONTROL 季度]**&#x200B;查看中，横幅说明每月金额为偶数拆分，只是建议而不是限制。 使用横幅来解释选定时段的剩余金额。 这不代表信用额度。
 
    在许可证开始日期的周年日重置已使用的积分。 未使用的积分不会结转。
 
@@ -113,7 +109,7 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
    * **[!UICONTROL 用户]**&#x200B;显示每个用户的名称和电子邮件地址。 单击列标题可对表进行排序。
    * **[!UICONTROL 本月积分]**&#x200B;显示用户本月使用的积分。
    * **[!UICONTROL 每月限制]**&#x200B;显示用户的限制，如果用户免除，则为&#x200B;**[!UICONTROL 无限制]**。
-   * 限制&#x200B;**的**%显示用户已使用的限制的百分比，并带有进度条。
+   * 限制&#x200B;]**的**[!UICONTROL %显示用户已使用的限制的百分比，并带有进度条。
    * **[!UICONTROL 状态]**&#x200B;显示用户是&#x200B;**[!UICONTROL 活动]**、**[!UICONTROL 非活动]**，还是已达到限制（**[!UICONTROL 已达到限制]**）。
 
    该表上方的计数器显示列出的用户数，例如126个中的50个。 若要查找用户，请在&#x200B;**[!UICONTROL 搜索]**&#x200B;中输入名称或电子邮件地址。
@@ -156,14 +152,10 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
    * **[!UICONTROL 自定义限制]：**&#x200B;输入选定用户每月可以花费的积分数。 例如，输入100可将每个月选定的50个用户限制为100个积分。 输入0以允许用户打开同事，但阻止他们提交提示。
    * **[!UICONTROL 无限制]：**&#x200B;将所选用户免除该限制。 仍会跟踪其使用情况。 此选项适用于需要探索同事能力的用户，例如管理人员或管理员。
 
-   <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
-
 1. 查看所选内容的摘要。
 1. 单击&#x200B;**[!UICONTROL 应用]**。
 
    现在，用户列表会显示每个选定用户的每月限制。
-
-   <!-- TODO: Add screenshot of the limit options and review summary. -->
 
 ## 了解警报和限制 {#alerts-and-enforcement}
 
@@ -181,8 +173,6 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 * 每周摘要于星期一09:00 UTC发送。 它显示用户数量达到其限制的80%或更多，数字为100%，且没有个人姓名。 您不能更改日期或时间。
 * 通知将转到每个人在其通知偏好设置中选择的渠道。 用户和管理员不会收到专用电子邮件。
 * 组织级别的警报（例如，当整个组织达到其许可积分的80%时）尚不可用。
-
-<!-- FLAG: PRD A4 and E1. Confirm the blocked-user message text (PRD: under review), and that the Monday 09:00 UTC default is customer-facing. -->
 
 当用户被阻止时，他们可以打开一个对话框，其中列出您组织的管理员及其姓名和电子邮件地址。 若要让用户继续，[提高或移除其每月限制](#set-credit-limits)。
 
