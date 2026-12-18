@@ -1,7 +1,7 @@
 ---
 title: 管理同事中的积分
 description: 了解如何在Adobe CX Enterprise Coworker中查看信用使用情况、设置用户的每月信用限制以及了解警报。 监控组织的消费和控制支出。
-last-substantial-update: '2026-12-02T00:00:00.000Z'
+last-substantial-update: 2026-12-18
 level: Beginner
 role: Admin
 product_v2:
@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: 49c92158a719cb3239bb0f34e52c2980a535a829
 workflow-type: tm+mt
-source-wordcount: '1462'
+source-wordcount: '1436'
 ht-degree: 0%
 ---
 <!--
@@ -35,8 +35,6 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 >
 >信贷管理正在逐步推广。 如果您在&#x200B;**[!UICONTROL 管理员设置]**&#x200B;中未看到&#x200B;**[!UICONTROL 积分]**，则表明贵组织尚未拥有该积分。
 
-<!-- FLAG: PRD says the Credits page is shown only to allowlisted orgs (feature flag). Confirm the customer-facing wording of this note. -->
-
 ## 开始之前 {#before-you-begin}
 
 您必须是同事管理员才能查看信用使用情况或设置信用限额。 您不需要Adobe Experience Platform许可证即可使用信用管理。
@@ -48,7 +46,7 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 
 ## 信用管理的工作方式 {#how-credits-work}
 
-每个组织在其合同期内都有许可证积分总数。 同事在人们使用积分时使用该积分。 信用管理为管理员提供了以下控制：
+每个组织在其年度许可期内都有总许可积分。 同事在人们使用积分时使用该积分。 信用管理为管理员提供了以下控制：
 
 * **可见性：**&#x200B;查看您组织的已许可、已用和可用积分、一段时间内的使用情况以及每个用户的使用情况。
 * **限制：**&#x200B;为每个用户设置每月信用额度。
@@ -63,35 +61,35 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 1. 打开配置文件菜单，然后单击&#x200B;**[!UICONTROL 管理员设置]**。
 1. 单击&#x200B;**[!UICONTROL 积分]**。
 
-   **[!UICONTROL 积分]**&#x200B;页面打开，其中包含两个选项卡：**[!UICONTROL 概述]**&#x200B;和&#x200B;**[!UICONTROL 积分使用情况]**。
-
-   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
+   **[!UICONTROL 积分]**&#x200B;页面打开，其中包含两个选项卡：**[!UICONTROL 概述]**&#x200B;和&#x200B;**[!UICONTROL 分配]**。
 
 ## 查看信用使用情况 {#view-credit-usage}
 
-使用视图可监控您的组织和每个用户的消耗量。 使用情况数据会在四小时内刷新，因此最近的活动可能尚未显示。
+使用视图可监控您的组织和每个用户的消耗量。 使用情况数据会在两小时内刷新，因此可能尚未显示最近的活动。
 
 1. [打开信用管理](#open-credit-management)。
 
-   ![显示合同使用情况、选定期间使用情况和使用情况图表的“积分”页。](./assets/credits-overview.png)
+   ![显示选定期间使用的积分、选定期间的使用情况和使用情况图表的“积分”页。](./assets/credits-overview.png)
 
-1. 单击&#x200B;**[!UICONTROL 概述]**。
+1. 在[!UICONTROL 积分]页面上，单击&#x200B;**[!UICONTROL 概述]**。
 1. 从第一个下拉菜单中Select句点类型，例如&#x200B;**[!UICONTROL 月]**。
 1. 使用箭头或第二个下拉菜单Select句点。
 
    所有日期均采用UTC格式。 页面显示数据运行的日期。
 
-1. 查看&#x200B;**[!UICONTROL 合同使用情况]**，其中显示您在整个合同期间的使用情况。
+1. 查看&#x200B;**[!UICONTROL 使用的积分]**&#x200B;及其旁边或下面的日期范围，该日期范围显示选定期间的使用情况。 例如，**[!UICONTROL 使用的积分· 12月1日至12月18日]**。
 
-   * 进度条显示合同积分总数中使用的积分，例如，已使用40,000个积分中的3,297个(8%)以及剩余的积分。
+   * 进度条显示年度许可证积分总数中已使用的积分以及剩余的积分。
    * 状态指示器显示您是否处于限制内，例如&#x200B;**[!UICONTROL 在限制内]**。
    * 数据源（**[!UICONTROL 许可证使用情况]**）以及上次更新的日期和时间显示在进度条下方。
 
 1. 查看选定期间的摘要卡片。
 
-   * **[!UICONTROL 合同积分]**&#x200B;显示合同中包含的积分以及合同期间的开始和结束日期。
-   * **[!UICONTROL 已使用]**&#x200B;显示选定期间使用的积分，并与上一个期间进行比较。
-   * **[!UICONTROL 剩余]**&#x200B;显示合同中剩余的积分，以及选定期间的每日平均使用情况。
+   * 在&#x200B;**[!UICONTROL 月]**&#x200B;视图中，第二张卡片是&#x200B;**[!UICONTROL 甚至每月拆分]**。 它会显示从您的年度许可证积分中得出的建议金额（甚至每月金额）。 这个数额是一个建议，而不是一个限制。
+   * **[!UICONTROL 已使用]**&#x200B;显示选定期间使用的积分，并与上一个期间进行比较。 在&#x200B;**[!UICONTROL 年]**&#x200B;视图中，此卡片还显示每日平均使用情况。
+   * 在&#x200B;**[!UICONTROL 月]**&#x200B;视图中，**[!UICONTROL 本月]**&#x200B;剩余的积分显示所选月剩余的积分。
+
+   积分每年获得许可。 在&#x200B;**[!UICONTROL 月]**&#x200B;和&#x200B;**[!UICONTROL 季度]**&#x200B;查看中，横幅说明每月金额为偶数拆分，只是建议而不是限制。 使用横幅来解释选定时段的剩余金额。 这不代表信用额度。
 
    在许可证开始日期的周年日重置已使用的积分。 未使用的积分不会结转。
 
@@ -99,11 +97,11 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 
    * **[!UICONTROL 累计使用量]**&#x200B;显示选定期间使用的积分运行总数。
    * **[!UICONTROL 每日使用情况]**&#x200B;显示选定期间每天使用的积分。 虚线显示每日平均值。
-   * **[!UICONTROL 每月总计]**&#x200B;显示合同期每个月使用的积分。 Select每月查看一次。 如果合同期刚过第一个月，则第一个月只能涵盖该月的一部分。
+   * **[!UICONTROL 每月总计]**&#x200B;显示年度许可证期限的每月使用的积分。 Select每月查看一次。 如果您的许可期限从头开始，则第一个月只能涵盖当月的一部分。
 
-   <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
+   <!-- FLAG: Confirm the other period types in the first dropdown menu and whether "Used" compares to the same days of the previous month. -->
 
-1. 单击&#x200B;**[!UICONTROL 信用使用情况]**。
+1. 单击&#x200B;**[!UICONTROL 分配]**。
 1. 查看用户表。
 
    此页面显示使用情况重置的日期以及上次更新限制的日期和时间。 该表具有以下列。
@@ -130,12 +128,12 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 
 ## 设置每月信用额度 {#set-credit-limits}
 
-设置每月信用额度以控制每个用户可以花费的信用额度。 您可以为一个用户、选定的用户或所有用户设置限制。 限制在每个日历月(UTC)月初重置，独立于您的合同期。 **[!UICONTROL 信用使用情况]**&#x200B;选项卡显示下次重置的日期。
+设置每月信用额度以控制每个用户可以花费的信用额度。 您可以为一个用户、选定的用户或所有用户设置限制。 限制在每个日历月(UTC)月初重置，独立于您的年度许可证期限。 **[!UICONTROL 分配]**&#x200B;选项卡显示下次重置的日期。
 
 1. [打开信用管理](#open-credit-management)。
-1. 单击&#x200B;**[!UICONTROL 信用使用情况]**。
+1. 单击&#x200B;**[!UICONTROL 分配]**。
 
-   ![信用使用情况选项卡，显示用户表及其每月限制和“为所有用户设置限制”按钮。](./assets/credit-usage.png)
+   ![显示用户表及其每月限制和“为所有用户设置限制”按钮的“分配”选项卡。](./assets/credits-allocation.png)
 
    该表列出了有权访问Co-worker的用户和技术（服务）帐户。 从同事中阻止的用户不符合条件，因此不会获得积分。
 
@@ -151,24 +149,13 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 
 1. 选择下列选项之一。
 
-   * **[!UICONTROL 建议的限制]：**&#x200B;同事计算每个用户的每月限制。 有关详细信息，请参阅[建议限制的计算方式](#suggested-limit)。
    * **[!UICONTROL 自定义限制]：**&#x200B;输入选定用户每月可以花费的积分数。 例如，输入100可将每个月选定的50个用户限制为100个积分。 输入0以允许用户打开同事，但阻止他们提交提示。
    * **[!UICONTROL 无限制]：**&#x200B;将所选用户免除该限制。 仍会跟踪其使用情况。 此选项适用于需要探索同事能力的用户，例如管理人员或管理员。
-
-   <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
 
 1. 查看所选内容的摘要。
 1. 单击&#x200B;**[!UICONTROL 应用]**。
 
-   现在，用户列表会显示每个选定用户的每月限制。 新用户从首次使用获得默认限制（如果设置）。
-
-   <!-- TODO: Add screenshot of the limit options and review summary. -->
-
-### 如何计算建议的限制 {#suggested-limit}
-
-建议的限制将您每月可用的积分除以符合条件的用户的数量，并将结果舍入到最近的100个积分。 每个月的可用信用额度是您当前合同期间的剩余信用额度除以合同剩余的月份。 符合条件的用户是有权访问同事的用户，且不免除该权限。 当您的合同续签时，同事会重新计算建议。
-
-<!-- FLAG: PRD: (Licensed - Consumed) / months left / eligible users, rounded to ~100. Confirm the UI shows the inputs and the result, and confirm the 1x to 10x multiplier if it ships in December. -->
+   现在，用户列表会显示每个选定用户的每月限制。
 
 ## 了解警报和限制 {#alerts-and-enforcement}
 
@@ -186,8 +173,6 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 * 每周摘要于星期一09:00 UTC发送。 它显示用户数量达到其限制的80%或更多，数字为100%，且没有个人姓名。 您不能更改日期或时间。
 * 通知将转到每个人在其通知偏好设置中选择的渠道。 用户和管理员不会收到专用电子邮件。
 * 组织级别的警报（例如，当整个组织达到其许可积分的80%时）尚不可用。
-
-<!-- FLAG: PRD A4 and E1. Confirm the blocked-user message text (PRD: under review), and that the Monday 09:00 UTC default is customer-facing. -->
 
 当用户被阻止时，他们可以打开一个对话框，其中列出您组织的管理员及其姓名和电子邮件地址。 若要让用户继续，[提高或移除其每月限制](#set-credit-limits)。
 
