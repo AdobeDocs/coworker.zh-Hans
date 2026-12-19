@@ -308,7 +308,7 @@ Co-worker Chat允许您使用自然语言查询、分析和处理[!DNL Experienc
 **相关信息**
 
 * [Adobe Campaign入门](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/new/get-started){target="_blank"}提供了Adobe Campaign v8的概述。
-* [同事](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/coworker){target="_blank"}概述了Adobe Campaign v8中的同事和可用技能。
+* [同事](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/new/coworker){target="_blank"}概述了Adobe Campaign v8中的同事和可用技能。
 * [Campaign Web中的同事](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker){target="_blank"}说明如何从Campaign Web中打开同事，并列出建议的提示。
 
 ## 优化
