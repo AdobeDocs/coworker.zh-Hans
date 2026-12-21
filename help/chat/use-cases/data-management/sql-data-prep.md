@@ -3,18 +3,18 @@ title: 使用SQL准备和管理数据
 description: 了解如何使用Data Distiller在Co-worker中生成、预览、优化、排查和计划SQL查询。
 keywords: Co-worker、SQL、数据Distiller、查询服务、SQL数据准备、查询计划
 solution: Experience Platform,CX Enterprise
-source-git-commit: dbf7fcb4bef28ceee19b5e30feef5ff50ecb0988
+source-git-commit: 3980114b9b65cd13f514f82d732baac233753b3f
 workflow-type: tm+mt
-source-wordcount: '1091'
+source-wordcount: '1379'
 ht-degree: 1%
 ---
 # 使用SQL准备和管理数据
 
-使用Adobe CX Enterprise Coworker中的自然语言提示使用SQL准备和管理Adobe Experience Platform数据。 使用SQL数据准备在对话中生成、预览、优化、排除和安排[数据Distiller](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/query/data-distiller/overview)查询。
+使用Adobe CX Enterprise Coworker中的自然语言提示使用SQL准备和管理Adobe Experience Platform数据。 使用SQL数据准备技能在对话中生成、预览、优化、排除和安排[数据Distiller](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/query/data-distiller/overview)查询。
 
 >[!AVAILABILITY]
 >
->在Co-worker中准备的SQL数据在Limited Availability中提供。
+>Co-worker中的SQL数据准备在有限可用性中提供。
 
 ## 先决条件 {#prerequisites}
 
@@ -22,10 +22,11 @@ ht-degree: 1%
 
 - 数据Distiller权利。
 - 访问同事。
+- 访问要使用的数据集、查询或模板。
 
 ## 快速入门 {#get-started}
 
-要开始，请打开Co-worker并输入描述要实现的SQL任务或结果的自然语言请求。
+要开始，请打开Co-worker并输入描述要实现的SQL任务或结果的自然语言请求。 您还可以直接从[查询服务UI](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/query/ui/overview)启动同事对话。
 
 您可以确定要在请求中使用的数据集。 如果需要其他信息才能完成任务，同事可以在继续之前询问后续问题。
 
@@ -35,7 +36,7 @@ Co-worker生成或更新SQL后，您可以继续对话以预览结果、优化�
 
 ## 支持的功能 {#supported-capabilities}
 
-可以将SQL数据准备用于以下任务：
+您可以将“SQL数据准备”用于以下任务：
 
 | 功能 | 描述 |
 | --- | --- |
@@ -46,7 +47,7 @@ Co-worker生成或更新SQL后，您可以继续对话以预览结果、优化�
 
 ## 准备和管理SQL查询 {#work-with-sql-data-preparation}
 
-在同一Co-worker对话中合并SQL数据准备功能，以优化查询并安排其定期执行。
+在同一同事对话中合并SQL数据准备功能，以优化查询并安排其重复执行。
 
 例如，您可以：
 
@@ -60,7 +61,7 @@ Co-worker生成或更新SQL后，您可以继续对话以预览结果、优化�
 
 查询预览最多返回五行。 要直接在Experience Platform中运行和使用查询，请参阅[查询编辑器UI指南](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/query/ui/user-guide)。
 
-<!-- To run a read-only query and retrieve more rows in Coworker, use [Execute Query](../data-insights/sql-execution.md). -->
+要运行只读查询并在Co-worker中检索超出预览限制的结果，请参阅[执行Distiller SQL查询](../data-insights/sql-execution.md)。
 
 ![Co-worker响应显示SQL查询结果的五行预览，以及用于将查询另存为模板或计划其定期执行的选项。](../../assets/sql-data-prep/query-preview.png)
 
@@ -78,10 +79,25 @@ Co-worker会返回生成的SQL，并可以运行查询来预览结果。
 
 ![Co-worker响应显示按事件类型汇总客户参与情况的已生成SQL，随后是事件总数和独特客户的表预览以及结果分析。](../../assets/sql-data-prep/authoring-result.png)
 
+#### 回答SQL生成调查表 {#sql-questionnaire}
+
+当您从查询服务启动SQL生成时，Co-worker可以显示&#x200B;**[!UICONTROL 问题]**&#x200B;面板，以在生成SQL之前收集您的查询要求。
+
+输入选项卡是可选的。 Select **[!UICONTROL 下一步]**&#x200B;在选项卡之间移动，或者选择&#x200B;**[!UICONTROL 跳过调查表]**&#x200B;继续对话而不完成调查表。
+
+| 选项卡 | 提供什么 |
+| --- | --- |
+| **[!UICONTROL 目标]** | 选择要生成的查询类型： **[!UICONTROL 聚合/报告]**&#x200B;以汇总数据；**[!UICONTROL 构建受众]**&#x200B;以准备SQL以使用Distiller数据受众；**[!UICONTROL 转换/准备数据]**&#x200B;以清理、联接或改变数据形状；或&#x200B;**[!UICONTROL 浏览/临时]**&#x200B;以调查或采样数据。 |
+| **[!UICONTROL Source数据]** | 输入一个或多个数据集或表名称。 |
+| **[!UICONTROL 详细信息]** | 以纯语言描述所需的逻辑、过滤器、时间范围或输出。 |
+
+在&#x200B;**[!UICONTROL 审核]**&#x200B;选项卡上，在提交答案之前检查您的答案。 Co-worker总结了您的要求并继续处理查询。 可以通过在对话中提供其他说明来优化SQL。
 
 ### 优化现有SQL {#optimize-sql}
 
-要改进现有Data Distiller查询的性能而不改变其预期结果，请让Co-worker优化SQL。
+要改进现有Data Distiller查询的性能而不改变其预期结果，请让Co-worker优化SQL。 性能改进还可以降低Distiller计算消耗。
+
+当您从查询服务启动优化时，Co-worker将解析并验证查询，检查适用的护栏策略，并评估SQL的潜在性能改进。
 
 您可以要求同事解释更改，比较原始和优化的SQL，并提供验证或查询计划信息。
 
@@ -163,10 +179,10 @@ Co-worker更正查询后，要求它运行查询并预览结果。
 
 ## 后续步骤 {#next-steps}
 
-<!-- To use your SQL queries in other Coworker workflows, see the following guides: -->
+要在其他Co-worker工作流中使用SQL查询，请参阅以下指南：
 
-<!-- - [Execute Query in Coworker](../data-insights/sql-execution.md) to run read-only SQL queries and inspect the results. -->
-<!-- - [Create an audience with SQL in Coworker](../audiences/create-audience.md) to define, create, and refresh audiences using data lake datasets. -->
+- [在Co-worker中执行Distiller SQL查询](../data-insights/sql-execution.md)以运行只读SQL查询并检查结果。
+- [在Co-worker中创建具有SQL的受众](../audiences/create-audience.md)，以使用数据湖数据集定义、创建和刷新受众。
 
 有关底层数据Distiller和查询服务功能的更多信息，请参阅以下指南：
 

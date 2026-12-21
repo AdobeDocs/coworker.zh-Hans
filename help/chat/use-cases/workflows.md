@@ -4,7 +4,7 @@ title: 同事聊天工作流
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: d3d58b50079f047ebf3d8713fb0ed1a4431d01f7
+source-git-commit: ddbc7bef9c57eb74ee031677ee56de685d50881c
 workflow-type: tm+mt
 source-wordcount: '9613'
 ht-degree: 6%
@@ -55,7 +55,7 @@ Co-worker Chat允许您使用自然语言查询、分析和处理[!DNL Experienc
 
 * [AEM中的代理功能：Brand Experience — 开发](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases)
 
-### 引导
+### 加入
 
 | 工作流 | 描述 | 技能 | 应用程序 | 示例提示 |
 | --- | --- | --- | --- | --- |
@@ -368,7 +368,7 @@ Co-worker Chat允许您使用自然语言查询、分析和处理[!DNL Experienc
 | --- | --- | --- | --- | --- |
 | [查找值得优化或清理的数据](./data-management/manage-data-lake-retention.md#find-data-worth-optimizing) | 了解是否可以通过将最大、使用率最低或遗忘的数据集显示为候选清理或数据湖保留策略而优化Experience Event数据 | `List datasets` | Adobe Experience Platform | “我感觉我的数据可以优化”<br> “帮助我了解我的数据的价值”<br> “优化我的沙盒数据”<br> “清理我的沙盒数据集” |
 | [调查数据集的使用情况并管理保留](./data-management/manage-data-lake-retention.md#check-how-actively-a-dataset-is-used) | 找到值得仔细研究的数据集后，可了解其使用积极性，对潜在数据湖保留策略的影响进行建模，并在准备就绪时设置、更改或删除该策略，并在进行任何更改之前进行审核和批准 | `Analyze dataset usage`, `Analyze dataset retention`, `Manage dataset retention` | Adobe Experience Platform | “我的Web事件数据集的使用情况如何？” <br> “如果在此数据集中设置60天的保留期，将会产生什么影响？” |
-| [使用SQL准备和管理数据](./data-management/sql-data-prep.md) | 从自然语言生成SQL，预览查询结果，优化现有查询，诊断和更正SQL错误，以及计划带有警报的定期查询 | <!-- TODO: Confirm skill names --> | Adobe Experience Platform | “编写SQL查询以按事件类型汇总客户参与度” <br>“优化此查询而不更改其结果” <br>“诊断和修复此SQL错误” <br>“安排此查询每天运行并在失败时提醒我” |
+| [使用SQL准备和管理数据](./data-management/sql-data-prep.md) | 从自然语言生成SQL，预览查询结果，优化现有查询，诊断和更正SQL错误，以及计划带有警报的定期查询 | `SQL Data Prep` | Adobe Experience Platform | “编写SQL查询以按事件类型汇总客户参与度” <br>“优化此查询而不更改其结果” <br>“诊断和修复此SQL错误” <br>“安排此查询每天运行并在失败时提醒我” |
 
 ## 沙盒工具
 

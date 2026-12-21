@@ -3,9 +3,9 @@ title: 在Co-worker中使用SQL创建受众
 description: 了解如何在Co-worker中定义和确定SQL受众的大小、确认数据Distiller构建以及计划受众刷新。
 keywords: Co-worker、创建受众、SQL、数据Distiller、受众刷新
 solution: Experience Platform,Real-Time Customer Data Platform,CX Enterprise
-source-git-commit: 69cece8cc09f3233b13d8ece6227f7777f98f473
+source-git-commit: 3980114b9b65cd13f514f82d732baac233753b3f
 workflow-type: tm+mt
-source-wordcount: '1699'
+source-wordcount: '1688'
 ht-degree: 1%
 ---
 # 在Co-worker中使用SQL创建受众
@@ -132,5 +132,5 @@ ht-degree: 1%
 
 使用以下指南可准备和检查定义受众的查询：
 
-- Co-worker [&#128279;](https://experienceleague.adobe.com/zh-hans/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)中的SQL数据准备显示如何编写、预览和优化SQL。
-- [Co-worker中的执行查询](../data-insights/sql-execution.md)显示如何在创建受众之前运行只读查询并检查结果。
+- [使用SQL准备和管理数据](../data-management/sql-data-prep.md)显示如何编写、预览和优化SQL。
+- [在Co-worker中执行Distiller SQL查询](../data-insights/sql-execution.md)显示如何在创建受众之前运行只读查询并检查结果。
