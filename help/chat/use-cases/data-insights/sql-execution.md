@@ -32,7 +32,7 @@ ht-degree: 2%
 | 写入或更改数据的其他语句 | 否 |
 | 一个请求中的多个语句 | 否 |
 
-执行查询不支持写入或大型导出。 要将查询结果保存为Experience Platform数据集，请参阅[从查询结果生成输出数据集](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets)。
+执行查询不支持写入或大型导出。 要将查询结果保存为Experience Platform数据集，请参阅[从查询结果生成输出数据集](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/query/ui/create-datasets)。
 
 ## 限制 {#limits}
 
@@ -48,7 +48,7 @@ ht-degree: 2%
 
 ### 结果大小 {#result-size}
 
-在您优化查询时，[SQL数据准备](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)最多可以预览5行。 使用“执行查询”运行查询时，对结果应用以下限制。
+在您优化查询时，[SQL数据准备](https://experienceleague.adobe.com/zh-hans/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)最多可以预览5行。 使用“执行查询”运行查询时，对结果应用以下限制。
 
 | 设置 | 值 |
 | --- | --- |
@@ -57,7 +57,7 @@ ht-degree: 2%
 
 如果查询产生的结果行数超过该限制所允许的数目，则Co-worker仅返回达到该限制值的行。 即使得出的结果中的行数恰好等于限制数，该结果也仍能完整。
 
-如果需要匹配记录的总数，请让同事使用相同的筛选器运行`COUNT(*)`查询。 若要按类别查看总计，请使用`GROUP BY`聚合数据。 要检查单个记录，请使用过滤器缩小查询范围。 要将查询结果保存为数据集，请参阅[从查询结果生成输出数据集](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets)。
+如果需要匹配记录的总数，请让同事使用相同的筛选器运行`COUNT(*)`查询。 若要按类别查看总计，请使用`GROUP BY`聚合数据。 要检查单个记录，请使用过滤器缩小查询范围。 要将查询结果保存为数据集，请参阅[从查询结果生成输出数据集](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/query/ui/create-datasets)。
 
 ### 并发 {#concurrency}
 
@@ -84,5 +84,5 @@ ht-degree: 2%
 
 有关相关的同事工作流，请参阅以下指南：
 
-- [Co-worker中的SQL数据准备](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)
+- [Co-worker中的SQL数据准备](https://experienceleague.adobe.com/zh-hans/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)
 - [在Co-worker中使用SQL创建受众](../audiences/create-audience.md)
