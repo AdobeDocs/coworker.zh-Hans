@@ -6,10 +6,10 @@ description: 了解CX Enterprise中的人工智能工具。 在CX Enterprise中�
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 36c6e97902389c2e888fbfc103d240d40404d97e
+source-git-commit: 71888bd132daf8a826d611d39839a73161421c84
 workflow-type: tm+mt
-source-wordcount: '428'
-ht-degree: 20%
+source-wordcount: '435'
+ht-degree: 19%
 ---
 
 # CX Enterprise Coworker {#content}
@@ -30,6 +30,7 @@ ht-degree: 20%
     - 数据分析 {#data-insights}
       - [关于分析数据](./chat/use-cases/data-insights/analytics-overview.md)
       - [开始分析数据](./chat/use-cases/data-insights/analytics-chat.md)
+      - [执行查询](./chat/use-cases/data-insights/sql-execution.md)
       - 智能实施和管理 {#intelligent-implementation-and-administration}
         - [概述](./chat/use-cases/data-insights/data-governance-and-validation.md)
         - [规划实施](./chat/use-cases/data-insights/implementation-guide.md)
@@ -62,6 +63,7 @@ ht-degree: 20%
     - 受众 {#audiences}
       - [评估平台运行状况并构建受众](./chat/use-cases/audiences/create-audience-from-natural-language.md)
       - [从构思到激活就绪的受众](./chat/use-cases/audiences/from-idea-to-activation-ready-audience-with-coworker.md)
+      - [使用SQL创建受众](./chat/use-cases/audiences/create-audience.md)
       - [为什么我的受众会激增/减少？](./chat/use-cases/audiences/why-your-audience-size-changed.md)
       - [构建和验证Adobe Campaign v8受众](./chat/use-cases/audiences/build-and-validate-adobe-campaign-v8-audiences-technical-video.md)
     - 历程 {#journeys}
