@@ -1,26 +1,26 @@
 ---
-title: 在同事中执行查询
-description: 了解如何在Co-worker中运行只读SQL查询、了解执行限制以及查询结果和失败疑难解答。
+title: 在Co-worker中执行Distiller SQL查询
+description: 了解如何在Co-worker中运行只读Distiller SQL查询、了解执行限制以及查询结果和失败疑难解答。
 keywords: Co-worker、执行查询、SQL、查询服务、只读查询
 solution: Experience Platform,Real-Time Customer Data Platform,CX Enterprise
-source-git-commit: c14cace0b3d4361f0bd018a378993e9f96e9cbf3
+source-git-commit: 3980114b9b65cd13f514f82d732baac233753b3f
 workflow-type: tm+mt
-source-wordcount: '699'
+source-wordcount: '697'
 ht-degree: 2%
 ---
-# 在同事中执行查询
+# 在Co-worker中执行Distiller SQL查询
 
 >[!AVAILABILITY]
 >
->执行查询在2027年2月1日之前以有限容量提供。 如果在这之前您需要访问权限，请联系您的帐户团队。
+>执行Distiller SQL查询在2027年2月1日之前以有限容量提供。 如果在这之前您需要访问权限，请联系您的帐户团队。
 
-要回答有关Adobe Experience Platform数据的问题，请在Adobe CX Enterprise Coworker中询问。 您可以查看SQL并使用“执行查询”来获取同一对话中的答案。 执行查询在查询服务中运行只读查询。
+要回答有关Adobe Experience Platform数据的问题，请在Adobe CX Enterprise Coworker中询问。 您可以查看SQL并使用执行Distiller SQL查询来获取同一对话中的答案。 执行Distiller SQL查询在查询服务中运行只读查询。
 
 例如，询问“我的`web_events`数据集中有多少记录？” 检查Co-worker生成的SQL，然后要求Co-worker运行它。 查询返回一行，其中包含数据集中的记录总数。
 
 ## 支持的语句 {#read-only}
 
-执行查询接受每个请求的一个`SELECT`或`WITH ... SELECT`语句。 它拒绝写入或更改数据的语句以及包含多个语句的请求。
+执行Distiller SQL查询接受每个请求的单个`SELECT`或`WITH ... SELECT`语句。 它拒绝写入或更改数据的语句以及包含多个语句的请求。
 
 | 语句 | 受支持 |
 | --- | --- |
@@ -32,11 +32,11 @@ ht-degree: 2%
 | 写入或更改数据的其他语句 | 否 |
 | 一个请求中的多个语句 | 否 |
 
-执行查询不支持写入或大型导出。 要将查询结果保存为Experience Platform数据集，请参阅[从查询结果生成输出数据集](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/query/ui/create-datasets)。
+执行Distiller SQL查询不支持写入或大型导出。 要将查询结果保存为Experience Platform数据集，请参阅[从查询结果生成输出数据集](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets)。
 
 ## 限制 {#limits}
 
-以下限制适用于“执行查询”。
+以下限制适用于执行Distiller SQL查询。
 
 ### 运行时间 {#runtime}
 
@@ -44,11 +44,11 @@ ht-degree: 2%
 
 要减少运行时间，请添加过滤器、缩小日期范围或仅选择所需的列。
 
-执行查询运行在热交互式查询服务群集上，成本可忽略不计。 创建受众并运行每次计划受众刷新都将使用Data Distiller计算小时数。
+执行Distiller SQL查询在热的interactive Query Service群集上运行，成本极低。 创建受众并运行每次计划受众刷新都将使用Data Distiller计算小时数。
 
 ### 结果大小 {#result-size}
 
-在您优化查询时，[SQL数据准备](https://experienceleague.adobe.com/zh-hans/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)最多可以预览5行。 使用“执行查询”运行查询时，对结果应用以下限制。
+在优化查询时，[SQL数据准备](../data-management/sql-data-prep.md)技能最多可以预览五行。 使用“执行Distiller SQL查询”运行查询时，对结果应用以下限制。
 
 | 设置 | 值 |
 | --- | --- |
@@ -57,11 +57,11 @@ ht-degree: 2%
 
 如果查询产生的结果行数超过该限制所允许的数目，则Co-worker仅返回达到该限制值的行。 即使得出的结果中的行数恰好等于限制数，该结果也仍能完整。
 
-如果需要匹配记录的总数，请让同事使用相同的筛选器运行`COUNT(*)`查询。 若要按类别查看总计，请使用`GROUP BY`聚合数据。 要检查单个记录，请使用过滤器缩小查询范围。 要将查询结果保存为数据集，请参阅[从查询结果生成输出数据集](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/query/ui/create-datasets)。
+如果需要匹配记录的总数，请让同事使用相同的筛选器运行`COUNT(*)`查询。 若要按类别查看总计，请使用`GROUP BY`聚合数据。 要检查单个记录，请使用过滤器缩小查询范围。 要将查询结果保存为数据集，请参阅[从查询结果生成输出数据集](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets)。
 
 ### 并发 {#concurrency}
 
-执行查询和查询服务UI共享沙盒的交互式会话池。 来自任一接口的查询可以使用所有可用会话。
+执行Distiller SQL查询，查询服务UI共享沙盒的交互式会话池。 来自任一接口的查询可以使用所有可用会话。
 
 如果池已满，Co-worker将等待并自动重试一次。
 
@@ -84,5 +84,5 @@ ht-degree: 2%
 
 有关相关的同事工作流，请参阅以下指南：
 
-- [Co-worker中的SQL数据准备](https://experienceleague.adobe.com/zh-hans/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)
+- [使用SQL准备和管理数据](../data-management/sql-data-prep.md)
 - [在Co-worker中使用SQL创建受众](../audiences/create-audience.md)
