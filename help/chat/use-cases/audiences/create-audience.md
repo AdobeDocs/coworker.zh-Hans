@@ -132,5 +132,5 @@ ht-degree: 1%
 
 使用以下指南可准备和检查定义受众的查询：
 
-- Co-worker ](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)中的[SQL数据准备显示如何编写、预览和优化SQL。
+- Co-worker [&#128279;](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)中的SQL数据准备显示如何编写、预览和优化SQL。
 - [Co-worker中的执行查询](../data-insights/sql-execution.md)显示如何在创建受众之前运行只读查询并检查结果。
