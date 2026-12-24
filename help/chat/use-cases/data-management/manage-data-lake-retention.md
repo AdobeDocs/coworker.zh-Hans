@@ -1,5 +1,5 @@
 ---
-title: 管理数据湖保留
+title: 通过数据管理代理技能管理数据湖保留
 description: 了解如何使用CX Coworker识别值得优化的体验事件数据，分析数据集使用情况和保留影响，以及管理数据湖保留策略。
 role: Developer
 level: Beginner, Intermediate
@@ -7,20 +7,20 @@ doc-type: Feature Video
 duration: 160
 last-substantial-update: 2026-10-09
 jira: KT-22762
-source-git-commit: 0ef1f562174f53393bab97a0d0c91c666810aa20
+source-git-commit: e8dc630f0e39e274676bc3dc8340cd7c0a1b0f34
 workflow-type: tm+mt
-source-wordcount: '1316'
+source-wordcount: '1329'
 ht-degree: 1%
 ---
-# 管理数据湖保留
+# 通过数据管理代理技能管理数据湖保留 {#manage-data-lake-retention}
 
-使用CX Coworker了解沙盒中Experience Event数据的价值，并确定可能受益于优化的数据。 您可以从广泛的请求开始，例如请求同事优化沙盒数据或清理数据集。 Co-worker使用Data Management Agent公开值得调查的数据集、分析数据集的使用积极性、对保留期的影响进行建模，并在适当时帮助您管理其数据湖保留策略。
+使用CX Coworker了解沙盒中Experience Event数据的价值，并确定可能受益于优化的数据。 您可以从广泛的请求开始，例如请求同事优化沙盒数据或清理数据集。 Co-worker使用数据管理代理技能来呈现值得调查的数据集、分析数据集的使用积极性、对保留期的影响进行建模，并在适当时帮助您管理其数据湖保留策略。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3504104?captions=chi_hans&learn=on)
 
 ## 开始之前 {#before-you-begin}
 
-确保您使用的沙盒包含要审查的数据集。 您还需要访问Data Management Agent和所需的Adobe Experience Platform权限。 请参阅[数据管理代理先决条件](https://experienceleague.adobe.com/zh-hans/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management#prerequisites)。
+确保您使用的沙盒包含要审查的数据集。 您还需要具有数据管理代理技能和所需的Adobe Experience Platform权限。 请参阅[数据管理代理技能先决条件](https://experienceleague.adobe.com/zh-hans/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management#prerequisites)。
 
 ## 优化沙盒中的数据 {#optimize-data-in-your-sandbox}
 
@@ -99,7 +99,7 @@ ht-degree: 1%
 
 ## 最佳实践 {#best-practices}
 
-使用数据管理代理时，请牢记以下做法：
+在使用数据管理代理技能时，请牢记以下实践：
 
 - **从大致的目标开始。** 如果您不知道哪个数据集需要引起注意，请让同事帮助您了解数据的价值或优化沙盒中的数据。 在分析单个数据集之前，使用列表数据集技能识别具有建议低使用情况或最近无使用情况的信号的数据集。
 - **在确认之前查看影响预览。** 在批准保留更改之前，请查看将保留和删除的内容。
@@ -107,4 +107,4 @@ ht-degree: 1%
 
 ## 后续步骤 {#next-steps}
 
-要了解有关数据管理代理的技能、范围、行为和限制的更多信息，请参阅[数据管理代理概述](https://experienceleague.adobe.com/zh-hans/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management)。 有关Adobe Experience Platform中数据湖保留策略如何工作的更多信息，请参阅[Experience Event数据集保留(TTL)指南](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/catalog/datasets/experience-event-dataset-retention-ttl-guide)。
+要了解有关数据管理代理技能的范围、行为和限制的更多信息，请参阅[数据管理代理技能概述](https://experienceleague.adobe.com/zh-hans/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management)。 有关Adobe Experience Platform中数据湖保留策略如何工作的更多信息，请参阅[Experience Event数据集保留(TTL)指南](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/catalog/datasets/experience-event-dataset-retention-ttl-guide)。
